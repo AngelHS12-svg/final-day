@@ -1,0 +1,7 @@
+{
+  "name": "FinalDay.Tests",
+  "rootNamespace": "FinalDay.Tests",
+  "references": ["FinalDay.Runtime", "FinalDay.Editor", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,49 @@
+# Unity-generated caches and machine-local state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.validation/
+
+# Generated builds
+/[Bb]uild/
+/[Bb]uilds/
+/Entrega/
+/[Cc]apturas/
+
+# IDE-generated files
+/.vs/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.opendb
+/*.VC.db
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Blender automatic backups; keep source .blend files
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.keystore
+*.pfx
+*.p12
+
+# Unity source assets and .meta files must remain tracked

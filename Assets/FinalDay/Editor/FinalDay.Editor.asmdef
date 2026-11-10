@@ -1,0 +1,6 @@
+{
+  "name": "FinalDay.Editor",
+  "rootNamespace": "FinalDay.Editor",
+  "references": ["FinalDay.Runtime", "Unity.ugui", "UnityEditor.TestRunner"],
+  "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "FinalDay.Runtime",
+  "rootNamespace": "FinalDay",
+  "references": ["Unity.InputSystem", "Unity.ugui"]
+}

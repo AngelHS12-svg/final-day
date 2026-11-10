@@ -1,0 +1,1 @@
+Capturas reales de SurvivalDemo en Play. Se congelaron el tiempo y la IA y se colocaron cámaras y objetos para inspección de interfaz y modelos. No representan una partida completa ni pruebas de rendimiento.

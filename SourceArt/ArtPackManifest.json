@@ -1,0 +1,47 @@
+[
+  {
+    "name": "FD_Survivor",
+    "triangles": 2924,
+    "renderers": 6
+  },
+  {
+    "name": "FD_Infected",
+    "triangles": 2720,
+    "renderers": 6
+  },
+  {
+    "name": "FD_Mutant",
+    "triangles": 3308,
+    "renderers": 6
+  },
+  {
+    "name": "FD_Medkit",
+    "triangles": 572,
+    "renderers": 1
+  },
+  {
+    "name": "FD_Radio",
+    "triangles": 768,
+    "renderers": 1
+  },
+  {
+    "name": "FD_SupplyCrate",
+    "triangles": 660,
+    "renderers": 1
+  },
+  {
+    "name": "FD_AmmoBox",
+    "triangles": 240,
+    "renderers": 1
+  },
+  {
+    "name": "FD_Workbench",
+    "triangles": 836,
+    "renderers": 1
+  },
+  {
+    "name": "FD_Pistol",
+    "triangles": 396,
+    "renderers": 1
+  }
+]

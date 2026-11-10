@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1001}
+  - component: {fileID: 1002}
+  m_Layer: 0
+  m_Name: Final Day - Demo jugable
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e987890d5d58e924f8fbfd2e9d7afae6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  palette:
+  - {fileID: 2100000, guid: 49f5e7c372054ab6a0060c8b43280aef, type: 2}
+  - {fileID: 2100000, guid: b9dca7341cd14131a9f8dc22feee0671, type: 2}
+  - {fileID: 2100000, guid: 6db046c6ab844ffa8fbb38ac805c3dcb, type: 2}
+  - {fileID: 2100000, guid: b2821df3323b46b498fbe6e2b71136dc, type: 2}
+  - {fileID: 2100000, guid: 46d20fdaf2e64624bb6eaa5d25c6097a, type: 2}
+  - {fileID: 2100000, guid: 680e61dbdc164ce0ac5e29cfc5b63e0b, type: 2}
+  - {fileID: 2100000, guid: d1ebec5a7d734eba87e4b4fb96239ca0, type: 2}
+  - {fileID: 2100000, guid: 0ba5d1c392274b73a746bb5742dfcc47, type: 2}
+  - {fileID: 2100000, guid: 9319f46f963648619459f1d791f87442, type: 2}
+  - {fileID: 2100000, guid: 3150750830b446838a8151d182f6c56f, type: 2}
+  - {fileID: 2100000, guid: d39e0d2ad7db415c9772f4ca4eff1232, type: 2}
+  - {fileID: 2100000, guid: 81e49bcb782d4e8c8d600dd3880557eb, type: 2}
+  - {fileID: 2100000, guid: a53a791c35c444e9b7f0bdd180422e7a, type: 2}
+  - {fileID: 2100000, guid: 9d775825c6694a4ba3eba855d7e6e967, type: 2}
+  - {fileID: 2100000, guid: 1257c8db910343218ff7b999e698ed91, type: 2}
+  - {fileID: 2100000, guid: 202d1037671848f9a683856997293cc3, type: 2}
+  - {fileID: 2100000, guid: 5696acc30a6c4a08ac0dfc9f568dccfe, type: 2}
+  - {fileID: 2100000, guid: c0d6f80599dc413199554da11bf4b7c9, type: 2}
+  - {fileID: 2100000, guid: 5be9d1421cc14b84af6aabcb0f13c67c, type: 2}
+  - {fileID: 2100000, guid: 464ae839473d4b20bd32f214767d2a23, type: 2}
+  - {fileID: 2100000, guid: 822e8a23e09e47d08445aeb17c1d1263, type: 2}
+  - {fileID: 2100000, guid: 231fc07d4e3a4ef9b8b2b9d5dc96b4e9, type: 2}
+  - {fileID: 2100000, guid: 943d1e444468401c91e4b2fc571d4b6f, type: 2}
+  - {fileID: 2100000, guid: f3cdcd6469d448dab7aa95225fb735d8, type: 2}
+  - {fileID: 2100000, guid: 62b812b2d30a42b2bda51fd8fb89a42d, type: 2}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1001}
