@@ -1,0 +1,74 @@
+Mono path[0] = 'C:/Users/angel/Final Day/Builds/FinalDayRelease/Final Day_Data/Managed'
+Mono config path = 'C:/Users/angel/Final Day/Builds/FinalDayRelease/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.0.37f1 (090b7797214c)
+[Subsystems] Discovering subsystems at path C:/Users/angel/Final Day/Builds/FinalDayRelease/Final Day_Data/UnitySubsystems
+kGfxThreadingModeSplitJobs is not supported on Direct3D 11. Reverting to kGfxThreadingModeClientWorkerJobs instead.
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3962 MB
+    Driver:   32.0.16.1062
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.107 seconds
+- Finished resetting the current domain, in  0.002 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 0.637000 ms
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.419500 ms
+Unloading 202 unused Assets to reduce memory usage. Loaded Objects now: 2287.
+Total: 1.605800 ms (FindLiveObjects: 0.117800 ms CreateObjectMapping: 0.031000 ms MarkObjects: 1.404000 ms  DeleteObjects: 0.053000 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+FINAL_DAY_STANDALONE_QA: Passed; C:/Users/angel/AppData/LocalLow/DefaultCompany/Final Day\Diagnosticos\Recorrido-20261130-190949-5e1e69\resultado.json
+[Physics::Module] Cleanup current backned.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.

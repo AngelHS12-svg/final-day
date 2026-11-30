@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0-rc.2",
+  "result": "Passed",
+  "checks": 26,
+  "failed_checks": 0,
+  "player_errors": 0,
+  "player_exit_code": 0,
+  "original_profile_unchanged": true,
+  "payload_sha256": "3214d2d9b1280c0fdf1bc7729809009634f0450721a13fc86e71c6ff8b8e5355",
+  "payload_unchanged": true,
+  "evidence_directory": "C:\\Users\\angel\\Final Day\\.validation\\RC2-Journey-Final",
+  "scope": "Automated compiled-player journey. Not an external beta or another-computer validation."
+}

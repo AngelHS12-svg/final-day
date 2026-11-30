@@ -8,6 +8,8 @@ F06,Funcionalidad,Estados,No reanudar derrota ni curar en pausa,StatesBlockInval
 F07,Funcionalidad,Trigger,Solo jugador con mision puede completar y fallo de guardado conserva carga,StatesBlockInvalidActionsAndFailedExtractionPreservesCargo,Aprobado automatizado
 F08,Funcionalidad,Municion,Reserva sin desbordamiento y transferencia limitada por capacidad,ReleaseFlowTests y revision de calculo de SurvivalSession,Aprobado automatizado y revision
 F09,Audio,Musica,Muestras finitas sin clipping y empalme sin salto,OriginalMusicLoopsWithoutInvalidSamplesOrClipping,Aprobado automatizado
+I01,Integracion Player,Recorrido completo,Mision caminada con combate extraccion reinicio fabricacion retirada y derrota,Recorrido-Player/resultado.json con 26 comprobaciones,Aprobado automatizado en rc.2
+I02,Integracion Player,Perfil aislado,Guardado normal y copia conservan sus hashes antes y despues,Recorrido-Player/resumen.json,Aprobado automatizado en rc.2
 M01,Manual,UI Windows,Inicio y salida mediante botones,Copia de prueba observada con Computer Use,Aprobado manual asistido
 M02,Manual,Teclado Windows,I abre mochila y Esc pausa,Confirmacion del estudiante el 29 de noviembre de 2026,Aprobado por estudiante
 P01,Rendimiento,Escena inicial,Medir equipo cuadros tiempos y memoria,Rendimiento.csv observacion local con limite de 120000 cuadros,Medido alcance limitado

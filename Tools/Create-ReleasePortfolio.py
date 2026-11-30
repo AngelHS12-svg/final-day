@@ -20,14 +20,14 @@ from reportlab.platypus import Paragraph, Table, TableStyle
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'Entrega/v1.0.0-rc.1'
+VERSION = '1.0.0-rc.2'
+OUT = ROOT / ('Entrega/v'+VERSION)
 OUT.mkdir(parents=True, exist_ok=True)
-PDF = OUT / 'FinalDay-Portafolio-1.0.0-rc.1.pdf'
+PDF = OUT / ('FinalDay-Portafolio-'+VERSION+'.pdf')
 QA = ROOT / 'Docs/QA'
 QA.mkdir(exist_ok=True)
 PICS = ROOT / 'Docs/Reporte/Release'
 META = json.loads((ROOT / 'Docs/Reporte/Plantilla/Portada.json').read_text(encoding='utf-8'))
-VERSION = '1.0.0-rc.1'
 REVISION = subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip()
 pdfmetrics.registerFont(TTFont('Arial', 'C:/Windows/Fonts/arial.ttf'))
 pdfmetrics.registerFont(TTFont('ArialBold', 'C:/Windows/Fonts/arialbd.ttf'))
@@ -143,7 +143,7 @@ def build(path,contents=None):
             if title=='Índice y control del documento': continue
             r.p(escape(title)+' <b>'+str(page)+'</b>',SMALL,3)
     else: r.p('Índice generado en la segunda pasada del documento.',SMALL)
-    r.p('Versión documentada: '+VERSION+'. Corte del proyecto: 29 de noviembre de 2026, America/Mexico_City. El documento distingue resultados comprobados, imágenes de inspección y actividades aún pendientes.',SMALL)
+    r.p('Versión documentada: '+VERSION+'. Corte del proyecto: 30 de noviembre de 2026, America/Mexico_City. El documento distingue resultados comprobados, imágenes de inspección y actividades aún pendientes.',SMALL)
     r.p('Código de referencia: '+REVISION+'.',SMALL)
 
     r.page('Introducción')
@@ -335,7 +335,7 @@ def build(path,contents=None):
     r.p('Las pruebas cubren reglas aisladas y casos de integración que entran en Play. Los archivos temporales evitan modificar el almacén real. La evidencia se conserva en Resultados-pruebas.xml y en el listado CSV de casos, identificados con la candidata documentada.')
     r.table(['Indicador','Resultado registrado'],[
         ('Casos automatizados',str(tests.get('total'))),('Aprobados / fallidos / omitidos',tests.get('passed')+' / '+tests.get('failed')+' / '+tests.get('skipped')),
-        ('Ejecución UTC',tests.get('start-time','')+'; corresponde al 29 de noviembre en México.'),('Build Windows',BUILD),
+        ('Ejecución UTC',tests.get('start-time','')+'; ejecución de cierre del 30 de noviembre de 2026 en México.'),('Build Windows',BUILD),
         ('Verificación del estudiante','Confirmó que I abre/cierra mochila y Esc pausa/reanuda en el ejecutable.'),
         ('Alcance','La automatización valida reglas y recorridos preparados; no sustituye la beta de jugabilidad con personas externas.')
     ],[180,324])
@@ -348,6 +348,28 @@ def build(path,contents=None):
         ('F05','Pausa, muerte, trigger y fallo de extracción respetan estado.','ReleaseFlowTests: aprobado.'),
         ('F06','Música tiene muestras válidas y la reserva no desborda.','ReleaseFlowTests: aprobado.')
     ],[40,264,200])
+
+    r.page('Recorrido automático del ejecutable','III  ASEGURAMIENTO DE CALIDAD')
+    journey_path=QA/'Recorrido-Player/resultado.json'
+    guard_path=QA/'Recorrido-Player/resumen.json'
+    if journey_path.exists() and guard_path.exists():
+        journey=json.loads(journey_path.read_text(encoding='utf-8-sig'))
+        guard=json.loads(guard_path.read_text(encoding='utf-8-sig'))
+        if journey['version']!=VERSION or journey['result']!='Passed' or not guard['original_profile_unchanged'] or not guard.get('payload_unchanged'):
+            raise ValueError('Compiled journey evidence must match this version and preserve the original profile.')
+        r.table(['Indicador','Resultado'],[
+            ('Versión del ejecutable',journey['version']),('Comprobaciones',len(journey['checks'])),
+            ('Fallos y errores del Player',str(guard['failed_checks'])+' / '+str(guard['player_errors'])),
+            ('Código de salida',guard['player_exit_code']),('Guardado original y copia','Sin cambios según hashes antes y después de ejecutar.'),
+            ('Huella del contenido probado',guard['payload_sha256']),
+            ('Inicio y fin UTC',journey['startedUtc']+' / '+journey['finishedUtc'])
+        ],[180,324])
+    else:
+        raise ValueError('Collect the compiled-player journey and profile guard evidence before creating the portfolio.')
+    r.p('La prueba se ejecuta con --qa-journey dentro del mismo Player de la candidata. Envía eventos de teclado y ratón al Input System, camina por el escenario con colisiones y mantiene activos los enemigos. No teletransporta al personaje, no inyecta suministros y no concede invulnerabilidad.')
+    r.p('Comprueba inicio, pausa, inventario, cámaras y linterna; recoge la llave, abre la puerta, registra los contenedores y recupera la radio. Durante el recorrido combate, regresa al refugio y verifica el archivo guardado. Después reinicia, fabrica y retira un botiquín, provoca una derrota mediante un enemigo real y comprueba la conservación del almacén.')
+    r.p('Se utiliza un perfil aislado dentro de Diagnosticos. El lanzador compara los hashes del guardado normal y su copia antes y después. El modo limita su ejecución a 60 FPS y silencia audio únicamente en ese proceso; no es una medición del rendimiento sin límite ni una beta humana.')
+    r.p('En Windows se puede ejecutar Probar-Recorrido.cmd desde la carpeta extraída. La herramienta PowerShell opcional añade la comprobación de hashes. El resultado JSON y el registro del Player permiten reproducir fallos; las instrucciones normales del juego permanecen en LEEME.',SMALL)
 
     r.page('Defectos corregidos y evidencia de regresión','III  ASEGURAMIENTO DE CALIDAD')
     r.table(['ID / gravedad','Defecto y corrección','Verificación'],[
@@ -364,7 +386,7 @@ def build(path,contents=None):
     metrics=QA/'Rendimiento.csv'
     if metrics.exists():
         with metrics.open(encoding='utf-8-sig',newline='') as f: measured=dict(list(csv.reader(f))[1:])
-        r.p('Se realizó una observación del ejecutable de Windows con el jugador en el punto inicial y enemigos activos. Es una medición de esa escena y equipo, no un recorrido completo ni una certificación de requisitos mínimos.')
+        r.p('Se conserva como antecedente una observación del ejecutable Windows 1.0.0-rc.1, con el jugador en el punto inicial y enemigos activos. Es una medición de esa escena, versión y equipo; no certifica mínimos ni equivale a medir todo el recorrido de la candidata actual.')
         labels=[('resolucion','Resolución',None),('gpu','GPU',None),('ram_equipo_mb','RAM del equipo en MB',0),('tiempo_jugando_segundos','Duración de la muestra en segundos',2),('cuadros_jugando','Cuadros de la muestra',0),('fps_promedio','FPS medios del bucle de Unity',2),('tiempo_cuadro_p95_ms','Tiempo por cuadro p95 en ms',2),('tiempo_cuadro_p99_ms','Tiempo por cuadro p99 en ms',2),('pico_memoria_unity_mb','Pico de memoria asignada por Unity en MB',2)]
         values=[]
         for key,label,precision in labels:

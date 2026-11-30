@@ -1,8 +1,8 @@
 # Final Day — Plan de cierre Release/Master 1.0.0
 
-Fecha de revisión: 29 de noviembre de 2026. Documento de planificación; las tareas pendientes todavía no constituyen funcionalidad entregada.
+Plan original del 29 de noviembre de 2026; revisión de avance del 30 de noviembre. Las tareas pendientes todavía no constituyen funcionalidad entregada.
 
-Avance del cierre: candidata Windows 1.0.0-rc.1 con estados explícitos, trigger de extracción, protección de guardado, música y volumen, icono y corrección de munición. Se registraron 23 pruebas aprobadas y compilación sin errores ni advertencias. Portafolio y paquetes se preparan en `Entrega/v1.0.0-rc.1`. La beta externa y otro equipo continúan pendientes para fundamentar Master; ver `Docs/QA/README.md`.
+Avance del cierre: candidata Windows 1.0.0-rc.2, con 23 pruebas de regresión y 26 comprobaciones del recorrido completo dentro del Player, además de compilación sin errores ni advertencias. El guardado real y su copia permanecieron intactos. Portafolio y paquetes se preparan en `Entrega/v1.0.0-rc.2`; rc.1 se conserva como antecedente. La beta externa y otro equipo continúan pendientes para fundamentar Master; ver `Docs/QA/README.md`.
 
 Entrega académica indicada: jueves 3 de diciembre de 2026, sin hora especificada. Objetivo del estudiante: terminar hoy, domingo 29 de noviembre. Última decisión de alcance: **solo Windows**. El estudiante había confirmado que el docente pide Windows y Android; Android queda pendiente frente a esa exigencia, aunque se excluya del trabajo de hoy.
 
@@ -223,13 +223,13 @@ El PDF contendrá el portafolio completo; los archivos auxiliares permitirán ve
 
 ### Lista de liberación Master
 
-- [ ] Requisitos trazados, alcance Windows cerrado y limitación de Android declarada.
-- [ ] Victoria, derrota, reinicio y segunda expedición comprobados en el ejecutable.
-- [ ] Interacciones, transacciones y guardado verificados, incluidos casos de error.
+- [x] Requisitos trazados, alcance Windows cerrado y limitación de Android declarada.
+- [x] Victoria, derrota, reinicio y segunda expedición comprobados en el ejecutable rc.2.
+- [x] Interacciones, transacciones y guardado verificados, incluidos casos de error.
 - [ ] Música y SFX presentes, configurables y sin duplicaciones al reiniciar.
 - [ ] Sin defectos críticos o graves abiertos; pruebas y mediciones finales identifican la versión.
 - [ ] Build de distribución sin errores críticos, ejecutable fuera del editor y probada desde el ZIP.
-- [ ] Alcance de distribución Windows identificado; Android permanece como requisito académico pendiente.
+- [x] Alcance de distribución Windows identificado; Android permanece como requisito académico pendiente.
 - [ ] UML, estados, storyboard, capturas y manual corresponden al código congelado.
 - [ ] Licencias, contribuciones, referencias y limitaciones revisadas.
 - [ ] PDF único revisado visualmente, con portada institucional, índice y cuatro secciones completas.

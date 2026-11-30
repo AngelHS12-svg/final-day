@@ -1,6 +1,6 @@
 # Final Day para Windows
 
-Versión 1.0.0-rc.1. Supervivencia local para un jugador en el Bosque de Santa Lucía.
+Versión 1.0.0-rc.2. Supervivencia local para un jugador en el Bosque de Santa Lucía.
 
 ## Instalar y jugar
 
@@ -48,6 +48,8 @@ Al morir se pierde la carga de la salida y se conserva el almacén de extraccion
 El guardado se encuentra en `Application.persistentDataPath/Refuge/profile-v1.json`, normalmente dentro de `%USERPROFILE%/AppData/LocalLow/DefaultCompany/Final Day/`. Su copia `.bak` se intenta recuperar si el archivo principal es ilegible. F12 guarda imágenes en `Capturas`, dentro de esa misma carpeta persistente. No elimines ni modifiques estos archivos mientras el juego esté abierto.
 
 ## Alcance y problemas conocidos
+
+La carpeta incluye `Probar-Recorrido.cmd` como diagnóstico opcional. Ejecuta una misión automática y comprueba extracción, reinicio, fabricación y derrota con un perfil separado. No uses los controles durante esa prueba; su resultado no sustituye jugar ni evaluar la diversión. El registro queda en `QA-Player.log` y el JSON dentro de `Diagnosticos`, en los datos persistentes. `Probar-Recorrido.ps1` añade la comparación del guardado original antes y después para quien utilice PowerShell.
 
 Esta candidata es para Windows, un jugador y una sola zona. No incluye servidores, saqueos entre usuarios, continuación a mitad de expedición ni versión Android. Sus animaciones son procedurales mediante pivotes de los modelos.
 

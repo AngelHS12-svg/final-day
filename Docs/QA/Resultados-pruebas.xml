@@ -1,85 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="23" result="Passed" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.9951628">
-  <test-suite type="TestSuite" id="1000" name="Final Day" fullname="Final Day" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.995163" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="23" result="Passed" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.9882177">
+  <test-suite type="TestSuite" id="1000" name="Final Day" fullname="Final Day" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.988218" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="EditMode" />
     </properties>
-    <test-suite type="Assembly" id="1031" name="FinalDay.Tests.dll" fullname="C:/Users/angel/Final Day/Library/ScriptAssemblies/FinalDay.Tests.dll" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.953672" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1031" name="FinalDay.Tests.dll" fullname="C:/Users/angel/Final Day/Library/ScriptAssemblies/FinalDay.Tests.dll" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.946390" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="8900" />
+        <property name="_PID" value="16224" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1032" name="FinalDay" fullname="FinalDay" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.953081" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1032" name="FinalDay" fullname="FinalDay" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.945537" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1033" name="Tests" fullname="FinalDay.Tests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.952583" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1033" name="Tests" fullname="FinalDay.Tests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.945089" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestFixture" id="1003" name="ExplorationTests" fullname="FinalDay.Tests.ExplorationTests" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:56Z" duration="0.006769" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1003" name="ExplorationTests" fullname="FinalDay.Tests.ExplorationTests" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:40Z" duration="0.007046" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1007" name="FailedLootPickupStaysInWorld" fullname="FinalDay.Tests.ExplorationTests.FailedLootPickupStaysInWorld" methodname="FailedLootPickupStaysInWorld" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1831364944" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.021415" asserts="0">
+            <test-case id="1007" name="FailedLootPickupStaysInWorld" fullname="FinalDay.Tests.ExplorationTests.FailedLootPickupStaysInWorld" methodname="FailedLootPickupStaysInWorld" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="803321795" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.026967" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1005" name="FailedPickupDoesNotPartiallyFillExistingStack" fullname="FinalDay.Tests.ExplorationTests.FailedPickupDoesNotPartiallyFillExistingStack" methodname="FailedPickupDoesNotPartiallyFillExistingStack" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="2060232120" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000775" asserts="0">
+            <test-case id="1005" name="FailedPickupDoesNotPartiallyFillExistingStack" fullname="FinalDay.Tests.ExplorationTests.FailedPickupDoesNotPartiallyFillExistingStack" methodname="FailedPickupDoesNotPartiallyFillExistingStack" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1919877327" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.000806" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1009" name="LockedDoorNeedsKeyAndKeepsKeyAfterOpening" fullname="FinalDay.Tests.ExplorationTests.LockedDoorNeedsKeyAndKeepsKeyAfterOpening" methodname="LockedDoorNeedsKeyAndKeepsKeyAfterOpening" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="793989456" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.014730" asserts="0">
+            <test-case id="1009" name="LockedDoorNeedsKeyAndKeepsKeyAfterOpening" fullname="FinalDay.Tests.ExplorationTests.LockedDoorNeedsKeyAndKeepsKeyAfterOpening" methodname="LockedDoorNeedsKeyAndKeepsKeyAfterOpening" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1119291679" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.016465" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1008" name="PickupCannotBeCollectedTwice" fullname="FinalDay.Tests.ExplorationTests.PickupCannotBeCollectedTwice" methodname="PickupCannotBeCollectedTwice" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1777767658" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000510" asserts="0">
+            <test-case id="1008" name="PickupCannotBeCollectedTwice" fullname="FinalDay.Tests.ExplorationTests.PickupCannotBeCollectedTwice" methodname="PickupCannotBeCollectedTwice" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="163957780" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.001360" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1004" name="PickupTooLargeLeavesBackpackUnchanged" fullname="FinalDay.Tests.ExplorationTests.PickupTooLargeLeavesBackpackUnchanged" methodname="PickupTooLargeLeavesBackpackUnchanged" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="292325933" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000299" asserts="0">
+            <test-case id="1004" name="PickupTooLargeLeavesBackpackUnchanged" fullname="FinalDay.Tests.ExplorationTests.PickupTooLargeLeavesBackpackUnchanged" methodname="PickupTooLargeLeavesBackpackUnchanged" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1029478115" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.000561" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1006" name="StackOverflowUsesAnotherSlotWithoutLosingItems" fullname="FinalDay.Tests.ExplorationTests.StackOverflowUsesAnotherSlotWithoutLosingItems" methodname="StackOverflowUsesAnotherSlotWithoutLosingItems" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="2084488553" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000235" asserts="0">
+            <test-case id="1006" name="StackOverflowUsesAnotherSlotWithoutLosingItems" fullname="FinalDay.Tests.ExplorationTests.StackOverflowUsesAnotherSlotWithoutLosingItems" methodname="StackOverflowUsesAnotherSlotWithoutLosingItems" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1262072163" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.000420" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1011" name="TacticalCameraDoesNotIncreaseInteractionRange" fullname="FinalDay.Tests.ExplorationTests.TacticalCameraDoesNotIncreaseInteractionRange" methodname="TacticalCameraDoesNotIncreaseInteractionRange" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1444108431" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000506" asserts="0">
+            <test-case id="1011" name="TacticalCameraDoesNotIncreaseInteractionRange" fullname="FinalDay.Tests.ExplorationTests.TacticalCameraDoesNotIncreaseInteractionRange" methodname="TacticalCameraDoesNotIncreaseInteractionRange" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="1506788283" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.000627" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1010" name="WallBlocksInteractionEvenWhenTargetIsInRange" fullname="FinalDay.Tests.ExplorationTests.WallBlocksInteractionEvenWhenTargetIsInRange" methodname="WallBlocksInteractionEvenWhenTargetIsInRange" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="843594010" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.001078" asserts="0">
+            <test-case id="1010" name="WallBlocksInteractionEvenWhenTargetIsInRange" fullname="FinalDay.Tests.ExplorationTests.WallBlocksInteractionEvenWhenTargetIsInRange" methodname="WallBlocksInteractionEvenWhenTargetIsInRange" classname="FinalDay.Tests.ExplorationTests" runstate="Runnable" seed="587549518" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.001734" asserts="0">
               <properties />
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1012" name="RefugeProgressTests" fullname="FinalDay.Tests.RefugeProgressTests" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:56Z" duration="0.000544" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1012" name="RefugeProgressTests" fullname="FinalDay.Tests.RefugeProgressTests" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:40Z" duration="0.000613" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1020" name="BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" fullname="FinalDay.Tests.RefugeProgressTests.BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" methodname="BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1811468310" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.058682" asserts="0">
+            <test-case id="1020" name="BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" fullname="FinalDay.Tests.RefugeProgressTests.BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" methodname="BlenderPrefabsHaveMetreScaleMaterialsAndArticulation" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1149897053" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.053779" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1018" name="CorruptAndUnversionedSavesArePreserved" fullname="FinalDay.Tests.RefugeProgressTests.CorruptAndUnversionedSavesArePreserved" methodname="CorruptAndUnversionedSavesArePreserved" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1562959508" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.004176" asserts="0">
+            <test-case id="1018" name="CorruptAndUnversionedSavesArePreserved" fullname="FinalDay.Tests.RefugeProgressTests.CorruptAndUnversionedSavesArePreserved" methodname="CorruptAndUnversionedSavesArePreserved" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="335414336" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:30Z" duration="0.005532" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1015" name="CraftAndWithdrawConserveStoredResources" fullname="FinalDay.Tests.RefugeProgressTests.CraftAndWithdrawConserveStoredResources" methodname="CraftAndWithdrawConserveStoredResources" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="360442330" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.011405" asserts="0">
+            <test-case id="1015" name="CraftAndWithdrawConserveStoredResources" fullname="FinalDay.Tests.RefugeProgressTests.CraftAndWithdrawConserveStoredResources" methodname="CraftAndWithdrawConserveStoredResources" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1441069097" result="Passed" start-time="2026-11-30 19:11:30Z" end-time="2026-11-30 19:11:31Z" duration="0.031241" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1014" name="DuplicateExtractionDoesNotCreditSuppliesTwice" fullname="FinalDay.Tests.RefugeProgressTests.DuplicateExtractionDoesNotCreditSuppliesTwice" methodname="DuplicateExtractionDoesNotCreditSuppliesTwice" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1347584515" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.023502" asserts="0">
+            <test-case id="1014" name="DuplicateExtractionDoesNotCreditSuppliesTwice" fullname="FinalDay.Tests.RefugeProgressTests.DuplicateExtractionDoesNotCreditSuppliesTwice" methodname="DuplicateExtractionDoesNotCreditSuppliesTwice" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1344604347" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.011590" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1019" name="FailedDiskWriteRollsBackBackpackWithdrawal" fullname="FinalDay.Tests.RefugeProgressTests.FailedDiskWriteRollsBackBackpackWithdrawal" methodname="FailedDiskWriteRollsBackBackpackWithdrawal" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1061888131" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.008425" asserts="0">
+            <test-case id="1019" name="FailedDiskWriteRollsBackBackpackWithdrawal" fullname="FinalDay.Tests.RefugeProgressTests.FailedDiskWriteRollsBackBackpackWithdrawal" methodname="FailedDiskWriteRollsBackBackpackWithdrawal" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1141722778" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.007345" asserts="0">
               <properties />
               <output><![CDATA[Final Day save write: No se puede crear un archivo que ya existe
 ]]></output>
             </test-case>
-            <test-case id="1016" name="FullBackpackDoesNotWithdrawStoredMedkit" fullname="FinalDay.Tests.RefugeProgressTests.FullBackpackDoesNotWithdrawStoredMedkit" methodname="FullBackpackDoesNotWithdrawStoredMedkit" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1922240591" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.002815" asserts="0">
+            <test-case id="1016" name="FullBackpackDoesNotWithdrawStoredMedkit" fullname="FinalDay.Tests.RefugeProgressTests.FullBackpackDoesNotWithdrawStoredMedkit" methodname="FullBackpackDoesNotWithdrawStoredMedkit" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="108718998" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.002838" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1017" name="ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" fullname="FinalDay.Tests.RefugeProgressTests.ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" methodname="ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="225786204" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.002869" asserts="0">
+            <test-case id="1017" name="ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" fullname="FinalDay.Tests.RefugeProgressTests.ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" methodname="ReadOnlySessionDoesNotConsumeMaterialsOrAddLoot" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="408287422" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.007336" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1013" name="SaveRoundTripAndCorruptPrimaryRecoversBackup" fullname="FinalDay.Tests.RefugeProgressTests.SaveRoundTripAndCorruptPrimaryRecoversBackup" methodname="SaveRoundTripAndCorruptPrimaryRecoversBackup" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1317179262" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.006060" asserts="0">
+            <test-case id="1013" name="SaveRoundTripAndCorruptPrimaryRecoversBackup" fullname="FinalDay.Tests.RefugeProgressTests.SaveRoundTripAndCorruptPrimaryRecoversBackup" methodname="SaveRoundTripAndCorruptPrimaryRecoversBackup" classname="FinalDay.Tests.RefugeProgressTests" runstate="Runnable" seed="1458339423" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.011420" asserts="0">
               <properties />
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1021" name="ReleaseFlowTests" fullname="FinalDay.Tests.ReleaseFlowTests" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:56Z" duration="0.001111" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1021" name="ReleaseFlowTests" fullname="FinalDay.Tests.ReleaseFlowTests" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:40Z" duration="0.001074" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1022" name="AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" fullname="FinalDay.Tests.ReleaseFlowTests.AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" methodname="AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="1901400493" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:46Z" duration="0.000903" asserts="0">
+            <test-case id="1022" name="AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" fullname="FinalDay.Tests.ReleaseFlowTests.AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" methodname="AmmunitionTransferCannotOverflowAndRetainsExcessInBackpack" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="23728056" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:31Z" duration="0.000885" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1023" name="OriginalMusicLoopsWithoutInvalidSamplesOrClipping" fullname="FinalDay.Tests.ReleaseFlowTests.OriginalMusicLoopsWithoutInvalidSamplesOrClipping" methodname="OriginalMusicLoopsWithoutInvalidSamplesOrClipping" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="62424439" result="Passed" start-time="2026-11-30 05:36:46Z" end-time="2026-11-30 05:36:47Z" duration="0.935854" asserts="0">
+            <test-case id="1023" name="OriginalMusicLoopsWithoutInvalidSamplesOrClipping" fullname="FinalDay.Tests.ReleaseFlowTests.OriginalMusicLoopsWithoutInvalidSamplesOrClipping" methodname="OriginalMusicLoopsWithoutInvalidSamplesOrClipping" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="1721765340" result="Passed" start-time="2026-11-30 19:11:31Z" end-time="2026-11-30 19:11:32Z" duration="0.955422" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1024" name="StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" fullname="FinalDay.Tests.ReleaseFlowTests.StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" methodname="StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="1190721446" result="Passed" start-time="2026-11-30 05:36:47Z" end-time="2026-11-30 05:36:51Z" duration="4.054109" asserts="0">
+            <test-case id="1024" name="StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" fullname="FinalDay.Tests.ReleaseFlowTests.StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" methodname="StatesBlockInvalidActionsAndFailedExtractionPreservesCargo" classname="FinalDay.Tests.ReleaseFlowTests" runstate="Runnable" seed="1767265356" result="Passed" start-time="2026-11-30 19:11:32Z" end-time="2026-11-30 19:11:35Z" duration="3.274684" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
               </properties>
@@ -87,27 +87,27 @@
 ]]></output>
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1025" name="RuntimeSmokeTests" fullname="FinalDay.Tests.RuntimeSmokeTests" classname="FinalDay.Tests.RuntimeSmokeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:56Z" duration="0.000155" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1025" name="RuntimeSmokeTests" fullname="FinalDay.Tests.RuntimeSmokeTests" classname="FinalDay.Tests.RuntimeSmokeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:40Z" duration="0.000163" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1026" name="ExpeditionStartsMovesSwitchesViewsAndCompletes" fullname="FinalDay.Tests.RuntimeSmokeTests.ExpeditionStartsMovesSwitchesViewsAndCompletes" methodname="ExpeditionStartsMovesSwitchesViewsAndCompletes" classname="FinalDay.Tests.RuntimeSmokeTests" runstate="Runnable" seed="1488669689" result="Passed" start-time="2026-11-30 05:36:51Z" end-time="2026-11-30 05:36:54Z" duration="2.788546" asserts="0">
+            <test-case id="1026" name="ExpeditionStartsMovesSwitchesViewsAndCompletes" fullname="FinalDay.Tests.RuntimeSmokeTests.ExpeditionStartsMovesSwitchesViewsAndCompletes" methodname="ExpeditionStartsMovesSwitchesViewsAndCompletes" classname="FinalDay.Tests.RuntimeSmokeTests" runstate="Runnable" seed="414207049" result="Passed" start-time="2026-11-30 19:11:35Z" end-time="2026-11-30 19:11:38Z" duration="2.781048" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
               </properties>
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1027" name="SurvivalGameplayTests" fullname="FinalDay.Tests.SurvivalGameplayTests" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 05:36:56Z" end-time="2026-11-30 05:36:58Z" duration="1.935992" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1027" name="SurvivalGameplayTests" fullname="FinalDay.Tests.SurvivalGameplayTests" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 19:11:40Z" end-time="2026-11-30 19:11:42Z" duration="1.927827" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1029" name="DeadActorsCannotHealOrDieTwice" fullname="FinalDay.Tests.SurvivalGameplayTests.DeadActorsCannotHealOrDieTwice" methodname="DeadActorsCannotHealOrDieTwice" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1299685108" result="Passed" start-time="2026-11-30 05:36:54Z" end-time="2026-11-30 05:36:54Z" duration="0.002292" asserts="0">
+            <test-case id="1029" name="DeadActorsCannotHealOrDieTwice" fullname="FinalDay.Tests.SurvivalGameplayTests.DeadActorsCannotHealOrDieTwice" methodname="DeadActorsCannotHealOrDieTwice" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1026311044" result="Passed" start-time="2026-11-30 19:11:38Z" end-time="2026-11-30 19:11:38Z" duration="0.002224" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1030" name="DemoHasNavigationCombatHealingLootAndVictory" fullname="FinalDay.Tests.SurvivalGameplayTests.DemoHasNavigationCombatHealingLootAndVictory" methodname="DemoHasNavigationCombatHealingLootAndVictory" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1803226234" result="Passed" start-time="2026-11-30 05:36:54Z" end-time="2026-11-30 05:36:58Z" duration="4.427604" asserts="0">
+            <test-case id="1030" name="DemoHasNavigationCombatHealingLootAndVictory" fullname="FinalDay.Tests.SurvivalGameplayTests.DemoHasNavigationCombatHealingLootAndVictory" methodname="DemoHasNavigationCombatHealingLootAndVictory" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1076491400" result="Passed" start-time="2026-11-30 19:11:38Z" end-time="2026-11-30 19:11:42Z" duration="4.384283" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1028" name="RemovingItemsIsAtomicAndFreesSlots" fullname="FinalDay.Tests.SurvivalGameplayTests.RemovingItemsIsAtomicAndFreesSlots" methodname="RemovingItemsIsAtomicAndFreesSlots" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1399374652" result="Passed" start-time="2026-11-30 05:36:58Z" end-time="2026-11-30 05:36:58Z" duration="0.001159" asserts="0">
+            <test-case id="1028" name="RemovingItemsIsAtomicAndFreesSlots" fullname="FinalDay.Tests.SurvivalGameplayTests.RemovingItemsIsAtomicAndFreesSlots" methodname="RemovingItemsIsAtomicAndFreesSlots" classname="FinalDay.Tests.SurvivalGameplayTests" runstate="Runnable" seed="1957779796" result="Passed" start-time="2026-11-30 19:11:42Z" end-time="2026-11-30 19:11:42Z" duration="0.001241" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />

@@ -1,9 +1,10 @@
 param(
-    [ValidatePattern('^[A-Za-z0-9][A-Za-z0-9.-]*$')][string]$Version = '1.0.0-rc.1',
+    [ValidatePattern('^[A-Za-z0-9][A-Za-z0-9.-]*$')][string]$Version = '1.0.0-rc.2',
     [string]$BuildDirectory = 'Builds/FinalDayRelease',
     [string]$TestResults = 'Docs/QA/Resultados-pruebas.xml'
 )
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'Get-WindowsPayload.ps1')
 $taskRoot = Split-Path -Parent $PSScriptRoot
 $taskBuild = Join-Path $taskRoot $BuildDirectory
 $taskDelivery = Join-Path $taskRoot ('Entrega/v'+$Version)
@@ -14,6 +15,11 @@ if (-not (Test-Path -LiteralPath $taskPdf)) { throw 'Generate and review the por
 if (-not (Test-Path -LiteralPath $taskReportPath) -or (Get-Content -LiteralPath $taskReportPath -Raw) -notmatch '^Succeeded; 0 errors;') { throw 'A successful Unity build report without errors is required.' }
 [xml]$taskTests=Get-Content -LiteralPath (Join-Path $taskRoot $TestResults)
 if ($taskTests.'test-run'.result -ne 'Passed' -or [int]$taskTests.'test-run'.failed -ne 0 -or [int]$taskTests.'test-run'.passed -lt 1) { throw 'Passing test evidence is required.' }
+$taskJourney=Get-Content -LiteralPath (Join-Path $taskRoot 'Docs/QA/Recorrido-Player/resultado.json') -Raw -Encoding utf8 | ConvertFrom-Json
+$taskJourneyGuard=Get-Content -LiteralPath (Join-Path $taskRoot 'Docs/QA/Recorrido-Player/resumen.json') -Raw -Encoding utf8 | ConvertFrom-Json
+if($taskJourney.version -ne $Version -or $taskJourney.result -ne 'Passed' -or -not $taskJourneyGuard.original_profile_unchanged -or $taskJourneyGuard.player_exit_code -ne 0 -or $taskJourneyGuard.player_errors -ne 0){throw 'Matching compiled-player journey and profile protection evidence are required.'}
+$taskPayload=Get-FinalDayWindowsPayloadFingerprint $taskBuild
+if(-not $taskJourneyGuard.payload_unchanged -or $taskPayload -ne $taskJourneyGuard.payload_sha256){throw 'The Windows runtime payload differs from the tested build; packaging stopped.'}
 New-Item -ItemType Directory -Path $taskDelivery -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $taskRoot 'Docs/MANUAL-WINDOWS.md') -Destination (Join-Path $taskBuild 'LEEME.md') -Force
 Copy-Item -LiteralPath (Join-Path $taskRoot 'Docs/LICENCIAS-Y-CREDITOS.md') -Destination (Join-Path $taskBuild 'CREDITOS-Y-LICENCIAS.md') -Force
@@ -25,6 +31,7 @@ Compress-Archive -LiteralPath $taskSource -DestinationPath (Join-Path $taskDeliv
 $taskEvidence=Join-Path $taskDelivery 'Evidencias-QA'
 New-Item -ItemType Directory -Path $taskEvidence -Force | Out-Null
 Get-ChildItem -LiteralPath (Join-Path $taskRoot 'Docs/QA') -File | Copy-Item -Destination $taskEvidence -Force
+Copy-Item -LiteralPath (Join-Path $taskRoot 'Docs/QA/Recorrido-Player') -Destination $taskEvidence -Recurse -Force
 Copy-Item -LiteralPath $taskReportPath -Destination (Join-Path $taskEvidence 'Informe-compilacion.txt') -Force
 $taskCommit=git -C $taskRoot rev-parse HEAD
 @"

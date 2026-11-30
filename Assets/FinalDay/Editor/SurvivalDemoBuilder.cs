@@ -10,7 +10,7 @@ namespace FinalDay.Editor
     public static class SurvivalDemoBuilder
     {
         public const string ScenePath = "Assets/FinalDay/Scenes/SurvivalDemo.unity";
-        public const string ReleaseVersion = "1.0.0-rc.1";
+        public const string ReleaseVersion = "1.0.0-rc.2";
         public const string BuildDirectory = "Builds/FinalDayRelease";
 
         [MenuItem("Tools/Final Day/Validar y crear entrega Windows")]
@@ -50,6 +50,9 @@ namespace FinalDay.Editor
             File.WriteAllText("Logs/FinalDay-DemoBuild.txt",summary);
             if(report.summary.result!=BuildResult.Succeeded) throw new InvalidOperationException("Demo build failed: "+summary);
             if(File.Exists("Docs/MANUAL-WINDOWS.md")) File.Copy("Docs/MANUAL-WINDOWS.md",BuildDirectory+"/LEEME.md",true);
+            if(File.Exists("Tools/Test-WindowsJourney.ps1")) File.Copy("Tools/Test-WindowsJourney.ps1",BuildDirectory+"/Probar-Recorrido.ps1",true);
+            if(File.Exists("Tools/Get-WindowsPayload.ps1")) File.Copy("Tools/Get-WindowsPayload.ps1",BuildDirectory+"/Get-WindowsPayload.ps1",true);
+            if(File.Exists("Tools/Probar-Recorrido.cmd")) File.Copy("Tools/Probar-Recorrido.cmd",BuildDirectory+"/Probar-Recorrido.cmd",true);
             if(Directory.Exists("Docs/Licencias"))
             {
                 var notices = Path.Combine(BuildDirectory,"Licencias");
