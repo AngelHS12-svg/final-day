@@ -1,0 +1,1 @@
+Inspección estática de la interfaz real mediante cámara y RenderTexture en Unity, con resoluciones explícitas. No son capturas de una partida humana ni mediciones de rendimiento. Las pruebas funcionales del Player se conservan por separado.

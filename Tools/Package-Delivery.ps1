@@ -1,5 +1,5 @@
 param(
-    [ValidatePattern('^[A-Za-z0-9][A-Za-z0-9.-]*$')][string]$Version = '1.0.0-rc.2',
+    [ValidatePattern('^[A-Za-z0-9][A-Za-z0-9.-]*$')][string]$Version = '1.0.0',
     [string]$BuildDirectory = 'Builds/FinalDayRelease',
     [string]$TestResults = 'Docs/QA/Resultados-pruebas.xml'
 )
@@ -32,6 +32,7 @@ $taskEvidence=Join-Path $taskDelivery 'Evidencias-QA'
 New-Item -ItemType Directory -Path $taskEvidence -Force | Out-Null
 Get-ChildItem -LiteralPath (Join-Path $taskRoot 'Docs/QA') -File | Copy-Item -Destination $taskEvidence -Force
 Copy-Item -LiteralPath (Join-Path $taskRoot 'Docs/QA/Recorrido-Player') -Destination $taskEvidence -Recurse -Force
+Copy-Item -LiteralPath (Join-Path $taskRoot 'Docs/QA/Instalacion-local') -Destination $taskEvidence -Recurse -Force
 Copy-Item -LiteralPath $taskReportPath -Destination (Join-Path $taskEvidence 'Informe-compilacion.txt') -Force
 $taskCommit=git -C $taskRoot rev-parse HEAD
 @"
@@ -39,15 +40,16 @@ FINAL DAY $Version - ENTREGA WINDOWS
 
 Para jugar: extrae FinalDay-$Version-Windows-x64.zip completo y abre Final Day.exe.
 Para editar: extrae el proyecto o clona https://github.com/AngelHS12-svg/final-day.git.
-Usa Unity 6000.0.37f1. El repositorio es privado y requiere acceso autorizado.
+Usa Unity 6000.0.37f1. Si el repositorio sigue privado requiere acceso autorizado.
 El portafolio unico esta en FinalDay-Portafolio-$Version.pdf.
 
 Commit del proyecto: $taskCommit
 Pruebas: $($taskTests.'test-run'.passed) aprobadas; $($taskTests.'test-run'.failed) fallidas.
 Build: $(Get-Content -LiteralPath $taskReportPath -Raw)
 
-Estado: candidata Windows. Beta externa y otro equipo pendientes para Master.
-Android no esta incluido. Los resultados de rendimiento se limitan al equipo y escena documentados.
+Estado: Release/Master Windows con QA local, instalacion limpia y prueba prolongada.
+No se realizo beta humana externa ni prueba en otro hardware. Android esta fuera del alcance.
+Los resultados de rendimiento se limitan al equipo y condiciones documentados.
 "@ | Set-Content -LiteralPath (Join-Path $taskDelivery 'LEEME-ENTREGA.txt') -Encoding utf8
 $taskHashPaths=@(Get-ChildItem -LiteralPath $taskDelivery -File | Where-Object { $_.Extension -in @('.zip','.pdf') })
 $taskHashPaths | ForEach-Object { $taskHash=Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256; $taskHash.Hash.ToLowerInvariant()+'  '+$_.Name } | Set-Content -LiteralPath (Join-Path $taskDelivery 'SHA256SUMS.txt') -Encoding ascii

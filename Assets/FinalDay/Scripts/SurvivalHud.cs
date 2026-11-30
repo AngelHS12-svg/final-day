@@ -22,6 +22,7 @@ namespace FinalDay
             var canvas=gameObject.AddComponent<Canvas>(); canvas.renderMode=RenderMode.ScreenSpaceOverlay; canvas.sortingOrder=20;
             var scaler=gameObject.AddComponent<CanvasScaler>(); scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution=new Vector2(1600,900); scaler.matchWidthOrHeight=.5f;
+            scaler.screenMatchMode=CanvasScaler.ScreenMatchMode.Expand;
             gameObject.AddComponent<GraphicRaycaster>();
 
             var mission=Panel("Misión",transform,new Vector2(0,1),new Vector2(24,-24),new Vector2(510,148));

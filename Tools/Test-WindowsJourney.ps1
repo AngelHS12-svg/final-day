@@ -1,7 +1,12 @@
 param(
     [string]$BuildDirectory = '',
     [string]$OutputDirectory = '',
-    [ValidateRange(60,600)][int]$TimeoutSeconds = 330
+    [ValidateRange(60,1200)][int]$TimeoutSeconds = 330,
+    [ValidateRange(640,3840)][int]$ScreenWidth = 1280,
+    [ValidateRange(480,2160)][int]$ScreenHeight = 720,
+    [switch]$Endurance,
+    [switch]$Screenshots,
+    [switch]$Visible
 )
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'Get-WindowsPayload.ps1')
@@ -24,8 +29,11 @@ function Get-TaskFingerprint([string]$Path){if(Test-Path -LiteralPath $Path){ret
 $taskBefore=Get-TaskFingerprint $taskUserSave
 $taskBackupBefore=Get-TaskFingerprint ($taskUserSave+'.bak')
 $taskPayloadBefore=Get-FinalDayWindowsPayloadFingerprint $taskBuild
-$taskArguments='--qa-journey -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -logFile "'+$taskLog+'"'
-$taskProcess=Start-Process -FilePath $taskExe -ArgumentList $taskArguments -WorkingDirectory $taskBuild -WindowStyle Hidden -PassThru
+$taskArguments='--qa-journey -screen-width '+$ScreenWidth+' -screen-height '+$ScreenHeight+' -screen-fullscreen 0 -logFile "'+$taskLog+'"'
+if($Endurance){$taskArguments+=' --qa-endurance'}
+if($Screenshots){$taskArguments+=' --qa-screenshots'}
+$taskWindowStyle=if($Visible){'Normal'}else{'Hidden'}
+$taskProcess=Start-Process -FilePath $taskExe -ArgumentList $taskArguments -WorkingDirectory $taskBuild -WindowStyle $taskWindowStyle -PassThru
 $taskClock=[Diagnostics.Stopwatch]::StartNew()
 while(-not $taskProcess.WaitForExit(1000)){
     if($taskClock.Elapsed.TotalSeconds -gt $TimeoutSeconds){
@@ -34,10 +42,12 @@ while(-not $taskProcess.WaitForExit(1000)){
     }
 }
 $taskLine=Get-Content -LiteralPath $taskLog -Encoding utf8 | Where-Object {$_ -match '^FINAL_DAY_STANDALONE_QA: '} | Select-Object -Last 1
-if($taskLine -notmatch '^FINAL_DAY_STANDALONE_QA: (Passed|Failed); (.+)$'){throw 'The Player did not produce a diagnostic result. Use a build with --qa-journey support.'}
-$taskResultPath=$Matches[2]
+$taskMatch=[regex]::Match([string]$taskLine,'^FINAL_DAY_STANDALONE_QA: (Passed|Failed); (.+)$')
+if(-not $taskMatch.Success){throw 'The Player did not produce a diagnostic result. Use a build with --qa-journey support.'}
+$taskResultPath=$taskMatch.Groups[2].Value
 $taskResult=Get-Content -LiteralPath $taskResultPath -Raw -Encoding utf8 | ConvertFrom-Json
 Copy-Item -LiteralPath $taskResultPath -Destination (Join-Path $taskOutput 'resultado.json') -Force
+Get-ChildItem -LiteralPath (Split-Path -Parent $taskResultPath) -Filter '*.png' -File | Copy-Item -Destination $taskOutput -Force
 $taskUnchanged=($taskBefore -eq (Get-TaskFingerprint $taskUserSave)) -and ($taskBackupBefore -eq (Get-TaskFingerprint ($taskUserSave+'.bak')))
 $taskPayloadAfter=Get-FinalDayWindowsPayloadFingerprint $taskBuild
 $taskSummary=[ordered]@{

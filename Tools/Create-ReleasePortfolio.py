@@ -20,7 +20,7 @@ from reportlab.platypus import Paragraph, Table, TableStyle
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '1.0.0-rc.2'
+VERSION = '1.0.0'
 OUT = ROOT / ('Entrega/v'+VERSION)
 OUT.mkdir(parents=True, exist_ok=True)
 PDF = OUT / ('FinalDay-Portafolio-'+VERSION+'.pdf')
@@ -150,7 +150,7 @@ def build(path,contents=None):
     r.p('Final Day es un videojuego de supervivencia con infectados desarrollado en Unity para PC. El proyecto surgió de una preferencia concreta: explorar casas y recuperar objetos útiles con una sensación de búsqueda más creíble, evitando que toda la progresión dependa de repetir la recolección de madera y piedra.')
     r.p('En esta primera versión delimitamos una expedición al Bosque de Santa Lucía. El jugador entra a una casa, un taller y un campamento, administra su salud y munición y decide cómo regresar al refugio. Buscar una llave o romper una ventana cambia la exposición al peligro, porque el ruido puede atraer a los enemigos.')
     r.p('El objetivo académico es integrar planeación, programación orientada a objetos, física, interfaz y despliegue. Este portafolio relaciona esas unidades con decisiones del código, reglas observables y evidencias del proyecto, en lugar de presentar definiciones aisladas del videojuego.')
-    r.p('La candidata de Windows está compilada y cuenta con '+tests.get('passed','0')+' pruebas automatizadas aprobadas. Se conserva como candidata de liberación porque la beta con personas externas y la validación de un equipo mínimo aún requieren evidencia adicional. La petición inicial de entregar también Android queda pendiente: la última decisión del estudiante fue concentrar esta entrega en Windows.')
+    r.p('Se entrega la versión Release/Master 1.0.0 para Windows, validada mediante regresión, instalación limpia y recorridos automatizados en este equipo. La estrategia final de aceptación utiliza QA local por disponibilidad de dispositivos y participantes. No se realizó beta humana externa ni comprobación en otro hardware; esas limitaciones se declaran y no se presentan como resultados obtenidos. Android está fuera del alcance por indicación del estudiante.')
     r.image('02_primera_persona','Figura 1. Vista principal de la candidata. Render de inspección del proyecto actual.',maxheight=210)
 
     r.page('Ficha técnica y propuesta de juego','I  GDD Y PLANEACIÓN')
@@ -371,6 +371,13 @@ def build(path,contents=None):
     r.p('Se utiliza un perfil aislado dentro de Diagnosticos. El lanzador compara los hashes del guardado normal y su copia antes y después. El modo limita su ejecución a 60 FPS y silencia audio únicamente en ese proceso; no es una medición del rendimiento sin límite ni una beta humana.')
     r.p('En Windows se puede ejecutar Probar-Recorrido.cmd desde la carpeta extraída. La herramienta PowerShell opcional añade la comprobación de hashes. El resultado JSON y el registro del Player permiten reproducir fallos; las instrucciones normales del juego permanecen en LEEME.',SMALL)
 
+    r.page('Instalación limpia y resoluciones','III  ASEGURAMIENTO DE CALIDAD')
+    local_runs=json.loads((QA/'Instalacion-local/resumen-global.json').read_text(encoding='utf-8'))
+    r.p('La distribución se comprimió, extrajo y ejecutó desde una carpeta nueva, con su propio ejecutable y datos. Es una instalación limpia portable en la misma computadora de desarrollo; no se presenta como otra máquina ni otro sistema operativo.')
+    r.table(['Prueba','Resolución real','Checks','Resultado'],[(x['prueba'],x['resolucion_real'],x['comprobaciones'],x['resultado']) for x in local_runs],[185,125,65,129])
+    r.image(QA/'Interfaz-resoluciones/1024x768.png','Inspección estática de la interfaz real en 4:3, mediante cámara y RenderTexture. El registro funcional del Player se conserva por separado.',maxheight=235)
+    r.p('Las capturas nativas totalmente negras de ventanas sin foco se excluyeron como evidencia visual. La revisión de diseño usa imágenes identificadas del render de Unity. El recorrido y la prueba prolongada tienen sus registros y huellas, sin atribuir opiniones a jugadores inexistentes.',SMALL)
+
     r.page('Defectos corregidos y evidencia de regresión','III  ASEGURAMIENTO DE CALIDAD')
     r.table(['ID / gravedad','Defecto y corrección','Verificación'],[
         ('B01 Grave','La victoria podía aparecer aunque fallara el guardado. TryCompleteExpedition conserva partida y carga si la escritura falla.','StatesBlockInvalidActionsAndFailedExtractionPreservesCargo: aprobado.'),
@@ -382,11 +389,11 @@ def build(path,contents=None):
     r.p('Los defectos previos se identifican como antecedentes de desarrollo. El repositorio comenzó con un commit consolidado, por lo que no se atribuye a cada corrección histórica un commit separado que no existe. Los registros técnicos y las pruebas actuales constituyen la evidencia disponible.')
     r.p('Las imágenes de derrota y victoria del manual muestran pantallas reales con posiciones y estados preparados. Su apariencia no se usa como demostración de haber superado una partida natural ni de haber corregido un defecto de persistencia: eso se sustenta en las pruebas y resultados anteriores.',SMALL)
 
-    r.page('Rendimiento y beta con usuarios','III  ASEGURAMIENTO DE CALIDAD')
+    r.page('Rendimiento de la versión Windows','III  ASEGURAMIENTO DE CALIDAD')
     metrics=QA/'Rendimiento.csv'
     if metrics.exists():
         with metrics.open(encoding='utf-8-sig',newline='') as f: measured=dict(list(csv.reader(f))[1:])
-        r.p('Se conserva como antecedente una observación del ejecutable Windows 1.0.0-rc.1, con el jugador en el punto inicial y enemigos activos. Es una medición de esa escena, versión y equipo; no certifica mínimos ni equivale a medir todo el recorrido de la candidata actual.')
+        r.p('La Master se probó desde una instalación limpia en esta computadora, con expediciones repetidas y enemigos activos. La medición acumula al menos 300 segundos de juego. El diagnóstico limita ese proceso a 60 FPS: sus resultados evalúan estabilidad bajo ese límite, no rendimiento máximo ni otro hardware.')
         labels=[('resolucion','Resolución',None),('gpu','GPU',None),('ram_equipo_mb','RAM del equipo en MB',0),('tiempo_jugando_segundos','Duración de la muestra en segundos',2),('cuadros_jugando','Cuadros de la muestra',0),('fps_promedio','FPS medios del bucle de Unity',2),('tiempo_cuadro_p95_ms','Tiempo por cuadro p95 en ms',2),('tiempo_cuadro_p99_ms','Tiempo por cuadro p99 en ms',2),('pico_memoria_unity_mb','Pico de memoria asignada por Unity en MB',2)]
         values=[]
         for key,label,precision in labels:
@@ -396,13 +403,21 @@ def build(path,contents=None):
                 except ValueError: pass
             values.append((label,value))
         r.table(['Métrica','Valor de la observación'],values,[280,224])
-        r.p('La ventana de observación duró unos 340 segundos, pero la muestra alcanzó el límite de 120000 cuadros y contabilizó unos 161 segundos de juego. No equivale a cinco minutos de recorrido. El cálculo refleja el bucle de Unity, no la frecuencia presentada por el monitor. Se excluyen menús y medio segundo tras transiciones; la memoria corresponde a asignaciones de Unity. Es el equipo de desarrollo mientras se preparaba documentación, sin extrapolar a otros equipos.',SMALL)
+        r.p('Se excluyen menús y medio segundo tras reanudar; la memoria corresponde a asignaciones de Unity, no al proceso completo. Se registran ciclos de victoria, reinicio, fabricación y derrota. La medición pertenece al equipo de desarrollo y no certifica mínimos para otras computadoras.',SMALL)
     else:
         r.p('El proyecto incorpora un registrador opcional al iniciar con --benchmark. Registra equipo, resolución, FPS, percentiles de tiempo por cuadro y memoria asignada por Unity. A este corte no hay un CSV de medición incorporado; por ello no se publican cifras inventadas ni mínimos certificados.')
-    r.sub('Beta e instrumentos')
+    r.page('Instrumentos de evaluación y aceptación','III  ASEGURAMIENTO DE CALIDAD')
     r.p('La beta externa todavía no se ha realizado. La comprobación del teclado por el estudiante es una prueba manual del ejecutable y no una muestra de participantes independientes. Se prevé invitar de tres a cinco personas y conservar la versión, equipo y asistencia recibida.')
     r.p('Tarea práctica: completar una extracción sin explicación continua. Lista de cotejo: comprende objetivo, encuentra llave, identifica contenedor, administra salud, regresa y comprende el almacén. Escala Likert de 1 a 5: claridad, comodidad, legibilidad y dificultad. Reactivos abiertos: ¿dónde te confundiste?, ¿qué cambiarías? y ¿volverías a jugar?')
-    r.p('Criterio de cierre: ninguna falla crítica o grave abierta; recorrido completo comprobado; medición en otro equipo; resultados de la beta y correcciones trazables. El objetivo provisional de rendimiento es 30 FPS medios a 720p en el equipo que llegue a validarse, revisando también caídas y percentiles.')
+    r.table(['Instrumento / reactivo','Registro previsto'],[
+        ('Lista de cotejo: ¿completa la extracción?','Sí / no; anotar tiempo, ayudas recibidas y punto donde se detuvo.'),
+        ('Escala: entiendo el objetivo de la misión','1 totalmente en desacuerdo a 5 totalmente de acuerdo.'),
+        ('Escala: puedo leer el HUD y usar la mochila','1 totalmente en desacuerdo a 5 totalmente de acuerdo.'),
+        ('Pregunta abierta: ¿dónde te confundiste?','Respuesta libre vinculada a una pantalla o acción concreta.'),
+        ('Observación de jugabilidad','Anotar muertes, búsquedas fallidas y problemas de controles, sin sustituir las respuestas del participante.')
+    ],[250,254])
+    r.p('Estos instrumentos están preparados para una evaluación posterior. No contienen respuestas, participantes ni resultados simulados.',SMALL)
+    r.p('Criterio de aceptación de esta entrega Windows: regresión aprobada, instalación limpia en el equipo disponible, recorrido completo reproducible, guardado protegido, varias resoluciones y al menos 300 segundos de juego medidos con 30 FPS medios o más. La beta humana y otro hardware se conservan como validaciones posteriores, no ejecutadas.')
 
     r.page('Manual visual inicio HUD y reglas','IV  USUARIO DISTRIBUCIÓN Y LEGALIDAD')
     r.image('02_primera_persona','Figura 5. HUD de la expedición: misión arriba a la izquierda; tiempo y abatidos arriba a la derecha; salud abajo a la izquierda; arma y munición abajo a la derecha.')
@@ -484,10 +499,10 @@ def build(path,contents=None):
     r.page('Conclusión y decisión de liberación')
     r.p('Final Day ya integra un recorrido de supervivencia que se puede iniciar, jugar, ganar o perder y repetir. La continuidad del refugio conecta inventario, fabricación y persistencia. El trabajo de cierre incorporó estados explícitos, una extracción física y controles de audio, además de corregir fallos que podían afectar la conservación de recursos.')
     r.p('La programación orientada a objetos tiene una aplicación concreta: interacciones derivadas de una clase abstracta, componentes de salud reutilizables, operaciones de mochila y un servicio de archivos verificable con datos temporales. La evidencia automatizada respalda reglas específicas; las capturas permiten revisar presentación e interfaz.')
-    r.p('La versión documentada se mantiene como candidata Windows. La beta externa, una validación en otra computadora y los requisitos mínimos medidos siguen pendientes para fundamentar la declaración Master. Android también permanece fuera de esta entrega por la última decisión de alcance, aunque fue señalado como requisito académico.')
+    r.p('La versión 1.0.0 se libera como Master de Windows con aceptación de QA local. El informe declara la ausencia de beta externa y de pruebas en otro hardware; no se infieren opiniones de jugadores ni mínimos de rendimiento certificados. Android fue excluido por la última decisión de alcance. La publicación comercial sigue requiriendo su propia evaluación de compatibilidad, derechos y recepción del juego.')
     r.p('La siguiente decisión se tomará a partir de pruebas con personas: comprobar si explorar y regresar resulta comprensible e interesante, ajustar dificultad y legibilidad y cerrar los defectos observados. El multijugador con protección de bases desconectadas seguirá como una etapa distinta, con pruebas de red y reglas de servidor.')
     r.sub('Trazabilidad de los entregables')
-    r.table(['Unidad / requisito','Evidencia incluida'],[('I Planeación y GDD','Ficha, reglas, historia, arte, guiones, ocho viñetas y cronograma por hitos.'),('II POO y funcionamiento','UML, estados, física, eventos, transacciones y pruebas automatizadas.'),('II QA','Casos, resultados, defectos, observación de rendimiento e instrumentos de beta.'),('III Distribución y usuario','Manual visual, instalación, licencias, análisis de publicación e icono.'),('Pendientes declarados','Beta externa, otro equipo, mínimos certificados y Android.')],[170,334])
+    r.table(['Unidad / requisito','Evidencia incluida'],[('I Planeación y GDD','Ficha, reglas, historia, arte, guiones, ocho viñetas y cronograma por hitos.'),('II POO y funcionamiento','UML, estados, física, eventos, transacciones y pruebas automatizadas.'),('II QA','Casos, resultados, defectos, observación de rendimiento e instrumentos de beta.'),('III Distribución y usuario','Manual visual, instalación, licencias, análisis de publicación e icono.'),('Pendientes declarados','Beta externa, otro equipo y mínimos certificados.'),('Fuera del alcance','Android, por decisión del estudiante; entrega solo Windows.')],[170,334])
 
     r.page('Referencias')
     references=[

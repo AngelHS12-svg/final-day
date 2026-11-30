@@ -30,7 +30,7 @@ namespace FinalDay.Editor
             EditorApplication.isPlaying = true;
         }
 
-        static void Capture(SurvivalSession session, string path)
+        public static void Capture(SurvivalSession session, string path, int width=1600, int height=900)
         {
             if (!Application.isBatchMode) { ScreenCapture.CaptureScreenshot(path, 2); return; }
             var camera = session.view.ViewCamera;
@@ -38,16 +38,17 @@ namespace FinalDay.Editor
             canvas.renderMode = RenderMode.ScreenSpaceCamera;
             canvas.worldCamera = camera;
             canvas.planeDistance = .06f;
-            var output = new RenderTexture(1600, 900, 24);
+            var output = new RenderTexture(width, height, 24);
             var previous = RenderTexture.active;
-            var texture = new Texture2D(1600, 900, TextureFormat.RGB24, false);
+            var texture = new Texture2D(width, height, TextureFormat.RGB24, false);
             try
             {
                 camera.targetTexture = output;
+                canvas.GetComponent<UnityEngine.UI.CanvasScaler>().SendMessage("Update");
                 Canvas.ForceUpdateCanvases();
                 camera.Render();
                 RenderTexture.active = output;
-                texture.ReadPixels(new Rect(0, 0, 1600, 900), 0, 0);
+                texture.ReadPixels(new Rect(0, 0, width, height), 0, 0);
                 texture.Apply();
                 File.WriteAllBytes(path, texture.EncodeToPNG());
             }

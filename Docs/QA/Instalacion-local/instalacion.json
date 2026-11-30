@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "endurance": "At least 300 sampled gameplay seconds at 720p with 60 FPS diagnostic cap.",
+  "scope": "Fresh extraction on the same physical computer; not another device or human beta.",
+  "resolutions": [
+    "1024x768",
+    "1920x1080",
+    "2560x1080"
+  ],
+  "installation": "C:\\Users\\angel\\Final Day\\.validation\\Instalacion limpia Master-fd4fbb38fc4645e691929311c2708d09"
+}

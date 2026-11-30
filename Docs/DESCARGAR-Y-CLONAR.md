@@ -2,14 +2,14 @@
 
 ## Jugar en Windows
 
-La candidata actual es **1.0.0-rc.2**, con música, estados, extracción y diagnóstico de recorrido completo. Su ZIP se llama `FinalDay-1.0.0-rc.2-Windows-x64.zip`; el proyecto editable está en `FinalDay-1.0.0-rc.2-Proyecto-Unity.zip`. Las instrucciones de extracción son iguales a las de las versiones anteriores, que se conservan como antecedentes.
+La versión Release/Master actual es **1.0.0**, con música, estados, extracción y diagnóstico de recorrido completo. Su ZIP se llama `FinalDay-1.0.0-Windows-x64.zip`; el proyecto editable está en `FinalDay-1.0.0-Proyecto-Unity.zip`. Las instrucciones de extracción son iguales a las de las versiones anteriores, que se conservan como antecedentes.
 
-1. Abre [Final Day en GitHub](https://github.com/AngelHS12-svg/final-day). Inicia sesión con una cuenta que tenga acceso al repositorio privado.
-2. Abre [Releases](https://github.com/AngelHS12-svg/final-day/releases) y elige el ZIP de Windows desde **Assets**. Para la candidata actual se llama `FinalDay-1.0.0-rc.2-Windows-x64.zip`. El archivo «Source code (zip)» contiene el proyecto editable.
+1. Abre [Final Day en GitHub](https://github.com/AngelHS12-svg/final-day). Si el repositorio sigue privado, inicia sesión con una cuenta que tenga acceso.
+2. Abre [Releases](https://github.com/AngelHS12-svg/final-day/releases) y elige el ZIP de Windows desde **Assets**. Para la candidata actual se llama `FinalDay-1.0.0-Windows-x64.zip`. El archivo «Source code (zip)» contiene el proyecto editable.
 3. Extrae el ZIP completo en una carpeta local. Ejecuta `Final Day.exe` junto a la carpeta `Final Day_Data`, `UnityPlayer.dll` y los demás archivos extraídos. No necesitas instalar Unity para jugar. El ejecutable incluido es para Windows de 64 bits.
 4. Consulta [la guía de controles actual](MANUAL-WINDOWS.md) para iniciar una expedición.
 
-Si ya tienes el ZIP de la entrega local, puedes copiarlo a otra computadora y seguir desde el paso 3. En la computadora de desarrollo está en `Entrega/v1.0.0-rc.2/FinalDay-1.0.0-rc.2-Windows-x64.zip`.
+Si ya tienes el ZIP de la entrega local, puedes copiarlo a otra computadora y seguir desde el paso 3. En la computadora de desarrollo está en `Entrega/v1.0.0/FinalDay-1.0.0-Windows-x64.zip`.
 
 ## Clonar el proyecto para editarlo
 

@@ -4,8 +4,8 @@ Usar la candidata Windows publicada, no el editor de Unity. Esta prueba document
 
 ## Preparación
 
-1. Iniciar sesión con una cuenta que tenga acceso al repositorio privado y abrir [la entrega 1.0.0-rc.2](https://github.com/AngelHS12-svg/final-day/releases/tag/v1.0.0-rc.2).
-2. Descargar `FinalDay-1.0.0-rc.2-Windows-x64.zip` y extraer **todo** el contenido.
+1. Iniciar sesión con una cuenta que tenga acceso al repositorio privado y abrir [la entrega 1.0.0](https://github.com/AngelHS12-svg/final-day/releases/tag/v1.0.0).
+2. Descargar `FinalDay-1.0.0-Windows-x64.zip` y extraer **todo** el contenido.
 3. Mantener `Final Day.exe`, `Final Day_Data`, `UnityPlayer.dll`, las demás bibliotecas y el archivo LEEME juntos. No hace falta Unity ni Blender.
 4. Anotar versión de Windows, modelo del equipo y CPU/RAM/GPU si se conocen, además de resolución utilizada. No inventar datos de hardware.
 

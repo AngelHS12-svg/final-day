@@ -1,0 +1,340 @@
+Mono path[0] = 'C:/Users/angel/Final Day/.validation/Instalacion limpia Master-fd4fbb38fc4645e691929311c2708d09/Final Day_Data/Managed'
+Mono config path = 'C:/Users/angel/Final Day/.validation/Instalacion limpia Master-fd4fbb38fc4645e691929311c2708d09/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.0.37f1 (090b7797214c)
+[Subsystems] Discovering subsystems at path C:/Users/angel/Final Day/.validation/Instalacion limpia Master-fd4fbb38fc4645e691929311c2708d09/Final Day_Data/UnitySubsystems
+kGfxThreadingModeSplitJobs is not supported on Direct3D 11. Reverting to kGfxThreadingModeClientWorkerJobs instead.
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3962 MB
+    Driver:   32.0.16.1062
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.128 seconds
+- Finished resetting the current domain, in  0.002 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 1.802700 ms
+RenderGraph is now enabled.
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.651400 ms
+Unloading 202 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 5.853400 ms (FindLiveObjects: 0.862200 ms CreateObjectMapping: 0.417700 ms MarkObjects: 4.058500 ms  DeleteObjects: 0.512200 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.122400 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 6.494800 ms (FindLiveObjects: 0.593200 ms CreateObjectMapping: 0.089300 ms MarkObjects: 5.534600 ms  DeleteObjects: 0.277300 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.289600 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 2.133600 ms (FindLiveObjects: 0.077500 ms CreateObjectMapping: 0.032900 ms MarkObjects: 1.954300 ms  DeleteObjects: 0.068800 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.214900 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 1.663000 ms (FindLiveObjects: 0.143200 ms CreateObjectMapping: 0.042600 ms MarkObjects: 1.411500 ms  DeleteObjects: 0.065500 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.984600 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 2.423000 ms (FindLiveObjects: 0.077900 ms CreateObjectMapping: 0.033300 ms MarkObjects: 2.238500 ms  DeleteObjects: 0.073100 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.475100 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 1.706500 ms (FindLiveObjects: 0.145300 ms CreateObjectMapping: 0.037700 ms MarkObjects: 1.461200 ms  DeleteObjects: 0.062100 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.009100 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 2.557300 ms (FindLiveObjects: 0.279800 ms CreateObjectMapping: 0.050100 ms MarkObjects: 2.144400 ms  DeleteObjects: 0.082700 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.207900 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 1.511400 ms (FindLiveObjects: 0.073300 ms CreateObjectMapping: 0.032300 ms MarkObjects: 1.347600 ms  DeleteObjects: 0.058000 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.195000 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 1.552300 ms (FindLiveObjects: 0.076500 ms CreateObjectMapping: 0.030500 ms MarkObjects: 1.366500 ms  DeleteObjects: 0.078600 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.519000 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 1.689800 ms (FindLiveObjects: 0.089800 ms CreateObjectMapping: 0.036900 ms MarkObjects: 1.491400 ms  DeleteObjects: 0.071500 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.735300 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 1.751700 ms (FindLiveObjects: 0.147400 ms CreateObjectMapping: 0.039200 ms MarkObjects: 1.483100 ms  DeleteObjects: 0.081900 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.416300 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2426.
+Total: 2.185800 ms (FindLiveObjects: 0.117100 ms CreateObjectMapping: 0.047200 ms MarkObjects: 1.904600 ms  DeleteObjects: 0.116600 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: El perfil aislado comienza vacío = True
+FINAL_DAY_JOURNEY_CHECK: Enter inicia la expedición en el Player = True
+FINAL_DAY_JOURNEY_CHECK: I abre inventario y detiene el juego = True
+FINAL_DAY_JOURNEY_CHECK: Esc pausa la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Esc reanuda la expedición = True
+FINAL_DAY_JOURNEY_CHECK: Segunda cámara disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Cámara táctica disponible en el Player = True
+FINAL_DAY_JOURNEY_CHECK: Linterna disponible en el Player = True
+FINAL_DAY_JOURNEY_USE: Llave de la casa; Recogido: Llave de la casa ×1
+FINAL_DAY_JOURNEY_CHECK: Llave recogida mediante E y alcance real = True
+FINAL_DAY_JOURNEY_USE: Puerta; Puerta abierta.
+FINAL_DAY_JOURNEY_CHECK: Puerta de la casa abierta con la llave = True
+FINAL_DAY_JOURNEY_USE: Registrar armario médico; Encontraste Vendas ×2.
+FINAL_DAY_JOURNEY_CHECK: Armario registrado manteniendo E = True
+FINAL_DAY_JOURNEY_USE: FD_Medkit; Recogido: Botiquín ×1
+FINAL_DAY_JOURNEY_USE: Registrar caja de repuestos; Encontraste Piezas recuperadas ×4.
+FINAL_DAY_JOURNEY_CHECK: Piezas recuperadas desde el contenedor de la casa = True
+FINAL_DAY_JOURNEY_USE: FD_Radio; Recogido: Radio de emergencia ×1
+FINAL_DAY_JOURNEY_CHECK: Misión completada con botín del escenario sin inyectarlo = True
+FINAL_DAY_JOURNEY_CHECK: Trigger real completa la expedición caminada = True
+FINAL_DAY_JOURNEY_CHECK: Combate con enemigos activos durante el recorrido = True
+FINAL_DAY_JOURNEY_CHECK: La extracción acredita suministros y estadísticas en disco = True
+FINAL_DAY_JOURNEY_CHECK: El archivo guardado se puede leer tras la victoria = True
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.498300 ms
+Unloading 201 unused Assets to reduce memory usage. Loaded Objects now: 2427.
+Total: 5.492600 ms (FindLiveObjects: 0.749300 ms CreateObjectMapping: 0.136500 ms MarkObjects: 4.468000 ms  DeleteObjects: 0.138500 ms)
+
+FINAL_DAY_JOURNEY_CHECK: Escena y menú inicial disponibles = True
+FINAL_DAY_JOURNEY_CHECK: Perfil de diagnóstico permite escritura aislada = True
+FINAL_DAY_JOURNEY_CHECK: Reinicio de escena conserva el almacén de la salida anterior = True
+FINAL_DAY_JOURNEY_USE: FD_Workbench; Botiquín fabricado. Recógelo en el almacén del refugio.
+FINAL_DAY_JOURNEY_CHECK: Fabricación mediante estación conserva el costo = True
+FINAL_DAY_JOURNEY_USE: Almacén del refugio; Botiquín retirado del almacén. H para usarlo.
+FINAL_DAY_JOURNEY_CHECK: Retirada mediante estación conserva botiquines entre almacén y mochila = True
+FINAL_DAY_JOURNEY_CHECK: Un enemigo activo puede provocar derrota real = True
+FINAL_DAY_JOURNEY_CHECK: La derrota no modifica el almacén ya guardado = True
+FINAL_DAY_JOURNEY_CHECK: Estabilidad local: al menos 300 segundos de juego y 30 FPS medios bajo límite de 60 FPS = True
+FINAL_DAY_STANDALONE_QA: Passed; C:/Users/angel/AppData/LocalLow/DefaultCompany/Final Day\Diagnosticos\Recorrido-20261130-193536-c7784e\resultado.json
+[Physics::Module] Cleanup current backned.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.

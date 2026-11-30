@@ -1,0 +1,38 @@
+[
+  {
+    "prueba": "1024x768",
+    "resolucion_real": "1024x768",
+    "comprobaciones": 26,
+    "ciclos": 1,
+    "segundos_jugados": 47.98596388846636,
+    "fps_medios": 59.892513708384186,
+    "resultado": "Passed"
+  },
+  {
+    "prueba": "1920x1080",
+    "resolucion_real": "1920x1080",
+    "comprobaciones": 26,
+    "ciclos": 1,
+    "segundos_jugados": 48.03844150155783,
+    "fps_medios": 59.93116991330032,
+    "resultado": "Passed"
+  },
+  {
+    "prueba": "2560x1080",
+    "resolucion_real": "2560x1080",
+    "comprobaciones": 26,
+    "ciclos": 1,
+    "segundos_jugados": 48.0903770532459,
+    "fps_medios": 59.949623535035464,
+    "resultado": "Passed"
+  },
+  {
+    "prueba": "Resistencia-720p",
+    "resolucion_real": "1280x720",
+    "comprobaciones": 183,
+    "ciclos": 7,
+    "segundos_jugados": 324.94958592019975,
+    "fps_medios": 59.9508380502571,
+    "resultado": "Passed"
+  }
+]

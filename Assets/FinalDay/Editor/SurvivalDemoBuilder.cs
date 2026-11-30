@@ -10,7 +10,7 @@ namespace FinalDay.Editor
     public static class SurvivalDemoBuilder
     {
         public const string ScenePath = "Assets/FinalDay/Scenes/SurvivalDemo.unity";
-        public const string ReleaseVersion = "1.0.0-rc.2";
+        public const string ReleaseVersion = "1.0.0";
         public const string BuildDirectory = "Builds/FinalDayRelease";
 
         [MenuItem("Tools/Final Day/Validar y crear entrega Windows")]

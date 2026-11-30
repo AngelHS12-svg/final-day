@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.Profiling;
 
 namespace FinalDay
 {
@@ -26,6 +27,9 @@ namespace FinalDay
         {
             public string version, startedUtc, finishedUtc, system, gpu, profile, result, failure;
             public int exitCode;
+            public int cycles, width, height, ramMb, sampledFrames;
+            public string cpu;
+            public double gameplaySeconds, averageFps, p95Milliseconds, p99Milliseconds, peakUnityMb;
             public List<Check> checks = new List<Check>();
             public List<string> errors = new List<string>();
         }
@@ -38,6 +42,11 @@ namespace FinalDay
         string directory, profile;
         float started;
         bool hasPreviousBackground;
+        bool endurance, wasRunning, screenshots;
+        float warmUntil;
+        double sampledSeconds;
+        long peakMemory;
+        readonly List<float> frameTimes = new List<float>();
         readonly NavMeshPath path = new NavMeshPath();
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -61,7 +70,7 @@ namespace FinalDay
                 yield break;
             }
             var work = new Stack<IEnumerator>();
-            work.Push(Journey());
+            work.Push(Suite());
             // Flatten nested coroutines so failures produce an explicit report
             // and a nonzero process exit instead of leaving the player open.
             while (work.Count > 0)
@@ -79,7 +88,7 @@ namespace FinalDay
                 if (!more) { work.Pop(); continue; }
                 if (instruction is IEnumerator nested) work.Push(nested);
                 else yield return instruction;
-                if (Time.realtimeSinceStartup - started > 300) { Finish(false, "Tiempo límite de 300 segundos."); yield break; }
+                if (Time.realtimeSinceStartup - started > (endurance ? 900 : 300)) { Finish(false, "Tiempo límite del diagnóstico."); yield break; }
             }
             Finish(report.errors.Count == 0, report.errors.Count == 0 ? "" : "El Player registró errores; revisar la evidencia.");
         }
@@ -88,7 +97,10 @@ namespace FinalDay
         {
             started = Time.realtimeSinceStartup;
             report = new Report { version = Application.version, startedUtc = DateTime.UtcNow.ToString("O"),
-                system = SystemInfo.operatingSystem, gpu = SystemInfo.graphicsDeviceName };
+                system = SystemInfo.operatingSystem, gpu = SystemInfo.graphicsDeviceName,
+                cpu = SystemInfo.processorType, ramMb = SystemInfo.systemMemorySize, width = Screen.width, height = Screen.height };
+            endurance = Array.Exists(Environment.GetCommandLineArgs(), a => a == "--qa-endurance");
+            screenshots = Array.Exists(Environment.GetCommandLineArgs(), a => a == "--qa-screenshots");
             Application.logMessageReceived += OnLog;
             directory = Path.Combine(Application.persistentDataPath, "Diagnosticos", "Recorrido-" + DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N").Substring(0, 6));
             profile = Path.Combine(directory, "refuge-test.json");
@@ -103,6 +115,33 @@ namespace FinalDay
             InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
             keyboard = InputSystem.AddDevice<Keyboard>();
             mouse = InputSystem.AddDevice<Mouse>();
+        }
+
+        IEnumerator Suite()
+        {
+            do
+            {
+                profile = Path.Combine(directory, "refuge-cycle-" + (report.cycles + 1) + ".json");
+                report.profile = profile;
+                yield return Journey();
+                report.cycles++;
+                if (!endurance || sampledSeconds >= 300) break;
+                if (report.cycles >= 10) throw new InvalidOperationException("No se completaron 300 segundos de juego medidos.");
+                yield return Press(Key.Enter);
+            } while (true);
+            if (endurance) CheckThat(sampledSeconds >= 300 && frameTimes.Count / sampledSeconds >= 30,
+                "Estabilidad local: al menos 300 segundos de juego y 30 FPS medios bajo límite de 60 FPS");
+        }
+
+        void Update()
+        {
+            if (report == null || session == null || !session.IsRunning) { wasRunning = false; return; }
+            if (!wasRunning) { wasRunning = true; warmUntil = Time.realtimeSinceStartup + .5f; }
+            if (Time.realtimeSinceStartup < warmUntil || frameTimes.Count >= 1000000) return;
+            var duration = Time.unscaledDeltaTime;
+            if (duration <= 0 || float.IsNaN(duration) || float.IsInfinity(duration)) return;
+            frameTimes.Add(duration); sampledSeconds += duration;
+            if (frameTimes.Count % 60 == 0) peakMemory = Math.Max(peakMemory, Profiler.GetTotalAllocatedMemoryLong());
         }
 
         void OnLog(string message, string trace, LogType type)
@@ -150,11 +189,13 @@ namespace FinalDay
         IEnumerator Journey()
         {
             yield return AttachSession();
+            CaptureFrame("01-inicio");
             CheckThat(session.progress.Data.expeditions == 0, "El perfil aislado comienza vacío");
             yield return Press(Key.Enter);
             CheckThat(session.IsRunning, "Enter inicia la expedición en el Player");
             yield return Press(Key.I);
             CheckThat(session.InventoryOpen && Time.timeScale == 0, "I abre inventario y detiene el juego");
+            CaptureFrame("02-inventario");
             yield return Press(Key.I);
             yield return Press(Key.Escape);
             CheckThat(session.Paused, "Esc pausa la expedición");
@@ -195,6 +236,7 @@ namespace FinalDay
             var until = Time.realtimeSinceStartup + 3;
             while (!session.Won && Time.realtimeSinceStartup < until) { Queue(); yield return null; }
             CheckThat(session.Won, "Trigger real completa la expedición caminada");
+            CaptureFrame("03-victoria");
             CheckThat(session.Kills > 0, "Combate con enemigos activos durante el recorrido");
             var bank = session.progress.Data.Copy();
             CheckThat(bank.expeditions == 1 && bank.scrap >= 4 && bank.bandages >= 2 && bank.radios == 1,
@@ -226,6 +268,11 @@ namespace FinalDay
             CheckThat(session.State == ExpeditionState.Defeat, "Un enemigo activo puede provocar derrota real");
             CheckThat(new RefugeStore(profile).TryLoad(out saved, out _) && saved.expeditions == beforeDeath.expeditions
                 && saved.scrap == beforeDeath.scrap, "La derrota no modifica el almacén ya guardado");
+        }
+
+        void CaptureFrame(string name)
+        {
+            if (screenshots && report.cycles == 0) ScreenCapture.CaptureScreenshot(Path.Combine(directory, name + ".png"));
         }
 
         IEnumerator Walk(Vector3 destination, bool defend = true, bool allowDefeat = false)
@@ -355,6 +402,11 @@ namespace FinalDay
             try
             {
                 if (report == null) report = new Report();
+                frameTimes.Sort();
+                report.sampledFrames = frameTimes.Count; report.gameplaySeconds = sampledSeconds;
+                report.averageFps = sampledSeconds > 0 ? frameTimes.Count / sampledSeconds : 0;
+                report.p95Milliseconds = Percentile(.95f) * 1000; report.p99Milliseconds = Percentile(.99f) * 1000;
+                report.peakUnityMb = peakMemory / (1024d * 1024);
                 report.finishedUtc = DateTime.UtcNow.ToString("O"); report.result = success ? "Passed" : "Failed";
                 report.failure = failure; report.exitCode = success ? 0 : 1;
                 var output = Path.Combine(directory, "resultado.json");
@@ -369,6 +421,7 @@ namespace FinalDay
             }
             finally { Application.Quit(exitCode); }
         }
+        float Percentile(float p) => frameTimes.Count == 0 ? 0 : frameTimes[Mathf.Clamp(Mathf.CeilToInt(frameTimes.Count * p) - 1, 0, frameTimes.Count - 1)];
         void OnDestroy()
         {
             Application.logMessageReceived -= OnLog;

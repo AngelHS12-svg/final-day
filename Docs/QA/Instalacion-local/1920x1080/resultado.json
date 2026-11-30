@@ -1,0 +1,233 @@
+{
+    "version": "1.0.0",
+    "startedUtc": "2026-11-30T19:33:46.4324264Z",
+    "finishedUtc": "2026-11-30T19:34:36.1949541Z",
+    "system": "Windows 11  (10.0.26200) 64bit",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "profile": "C:/Users/angel/AppData/LocalLow/DefaultCompany/Final Day\\Diagnosticos\\Recorrido-20261130-193346-9a4beb\\refuge-cycle-1.json",
+    "result": "Passed",
+    "failure": "",
+    "exitCode": 0,
+    "cycles": 1,
+    "width": 1920,
+    "height": 1080,
+    "ramMb": 7896,
+    "sampledFrames": 2879,
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "gameplaySeconds": 48.03844150155783,
+    "averageFps": 59.93116991330032,
+    "p95Milliseconds": 16.81249961256981,
+    "p99Milliseconds": 16.966503113508226,
+    "peakUnityMb": 100.29190635681153,
+    "checks": [
+        {
+            "name": "Escena y menú inicial disponibles",
+            "passed": true,
+            "seconds": 0.35614752769470217,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.29, -15.00)"
+        },
+        {
+            "name": "Perfil de diagnóstico permite escritura aislada",
+            "passed": true,
+            "seconds": 0.3579573631286621,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.29, -15.00)"
+        },
+        {
+            "name": "El perfil aislado comienza vacío",
+            "passed": true,
+            "seconds": 0.3582887649536133,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.29, -15.00)"
+        },
+        {
+            "name": "Enter inicia la expedición en el Player",
+            "passed": true,
+            "seconds": 0.40603065490722659,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.26, -15.00)"
+        },
+        {
+            "name": "I abre inventario y detiene el juego",
+            "passed": true,
+            "seconds": 0.4559142589569092,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.24, -15.00)"
+        },
+        {
+            "name": "Esc pausa la expedición",
+            "passed": true,
+            "seconds": 0.555851936340332,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.14, -15.00)"
+        },
+        {
+            "name": "Esc reanuda la expedición",
+            "passed": true,
+            "seconds": 0.6063814163208008,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.08, -15.00)"
+        },
+        {
+            "name": "Segunda cámara disponible en el Player",
+            "passed": true,
+            "seconds": 0.6560940742492676,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.08, -15.00)"
+        },
+        {
+            "name": "Cámara táctica disponible en el Player",
+            "passed": true,
+            "seconds": 0.7062160968780518,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.08, -15.00)"
+        },
+        {
+            "name": "Linterna disponible en el Player",
+            "passed": true,
+            "seconds": 0.806110143661499,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.08, -15.00)"
+        },
+        {
+            "name": "Llave recogida mediante E y alcance real",
+            "passed": true,
+            "seconds": 6.198761463165283,
+            "health": 100.0,
+            "kills": 1,
+            "position": "(-9.30, 0.08, -4.72)"
+        },
+        {
+            "name": "Puerta de la casa abierta con la llave",
+            "passed": true,
+            "seconds": 7.233513355255127,
+            "health": 100.0,
+            "kills": 1,
+            "position": "(-7.31, 0.08, -4.09)"
+        },
+        {
+            "name": "Armario registrado manteniendo E",
+            "passed": true,
+            "seconds": 13.81062126159668,
+            "health": 100.0,
+            "kills": 4,
+            "position": "(-5.26, 0.28, 0.91)"
+        },
+        {
+            "name": "Piezas recuperadas desde el contenedor de la casa",
+            "passed": true,
+            "seconds": 19.919464111328126,
+            "health": 100.0,
+            "kills": 5,
+            "position": "(-10.09, 0.28, 4.81)"
+        },
+        {
+            "name": "Misión completada con botín del escenario sin inyectarlo",
+            "passed": true,
+            "seconds": 22.021347045898439,
+            "health": 100.0,
+            "kills": 5,
+            "position": "(-4.59, 0.28, 4.99)"
+        },
+        {
+            "name": "Trigger real completa la expedición caminada",
+            "passed": true,
+            "seconds": 32.22499084472656,
+            "health": 88.0,
+            "kills": 6,
+            "position": "(-1.02, 0.17, -15.43)"
+        },
+        {
+            "name": "Combate con enemigos activos durante el recorrido",
+            "passed": true,
+            "seconds": 32.22505569458008,
+            "health": 88.0,
+            "kills": 6,
+            "position": "(-1.02, 0.17, -15.43)"
+        },
+        {
+            "name": "La extracción acredita suministros y estadísticas en disco",
+            "passed": true,
+            "seconds": 32.22507095336914,
+            "health": 88.0,
+            "kills": 6,
+            "position": "(-1.02, 0.17, -15.43)"
+        },
+        {
+            "name": "El archivo guardado se puede leer tras la victoria",
+            "passed": true,
+            "seconds": 32.231868743896487,
+            "health": 88.0,
+            "kills": 6,
+            "position": "(-1.02, 0.17, -15.43)"
+        },
+        {
+            "name": "Escena y menú inicial disponibles",
+            "passed": true,
+            "seconds": 32.34333801269531,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.30, -15.00)"
+        },
+        {
+            "name": "Perfil de diagnóstico permite escritura aislada",
+            "passed": true,
+            "seconds": 32.34377670288086,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.30, -15.00)"
+        },
+        {
+            "name": "Reinicio de escena conserva el almacén de la salida anterior",
+            "passed": true,
+            "seconds": 32.343833923339847,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(0.00, 0.30, -15.00)"
+        },
+        {
+            "name": "Fabricación mediante estación conserva el costo",
+            "passed": true,
+            "seconds": 34.06282043457031,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(1.81, 0.18, -18.51)"
+        },
+        {
+            "name": "Retirada mediante estación conserva botiquines entre almacén y mochila",
+            "passed": true,
+            "seconds": 35.814762115478519,
+            "health": 100.0,
+            "kills": 0,
+            "position": "(-1.78, 0.08, -20.85)"
+        },
+        {
+            "name": "Un enemigo activo puede provocar derrota real",
+            "passed": true,
+            "seconds": 49.75925064086914,
+            "health": 0.0,
+            "kills": 0,
+            "position": "(-2.46, 0.08, -8.26)"
+        },
+        {
+            "name": "La derrota no modifica el almacén ya guardado",
+            "passed": true,
+            "seconds": 49.76002502441406,
+            "health": 0.0,
+            "kills": 0,
+            "position": "(-2.46, 0.08, -8.26)"
+        }
+    ],
+    "errors": []
+}

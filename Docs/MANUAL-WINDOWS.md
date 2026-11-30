@@ -1,6 +1,6 @@
 # Final Day para Windows
 
-Versión 1.0.0-rc.2. Supervivencia local para un jugador en el Bosque de Santa Lucía.
+Versión Release/Master Windows 1.0.0. Supervivencia local para un jugador en el Bosque de Santa Lucía. Validación local; sin beta externa ni certificación de otros equipos.
 
 ## Instalar y jugar
 
@@ -51,6 +51,6 @@ El guardado se encuentra en `Application.persistentDataPath/Refuge/profile-v1.js
 
 La carpeta incluye `Probar-Recorrido.cmd` como diagnóstico opcional. Ejecuta una misión automática y comprueba extracción, reinicio, fabricación y derrota con un perfil separado. No uses los controles durante esa prueba; su resultado no sustituye jugar ni evaluar la diversión. El registro queda en `QA-Player.log` y el JSON dentro de `Diagnosticos`, en los datos persistentes. `Probar-Recorrido.ps1` añade la comparación del guardado original antes y después para quien utilice PowerShell.
 
-Esta candidata es para Windows, un jugador y una sola zona. No incluye servidores, saqueos entre usuarios, continuación a mitad de expedición ni versión Android. Sus animaciones son procedurales mediante pivotes de los modelos.
+Esta versión es para Windows, un jugador y una sola zona. No incluye servidores, saqueos entre usuarios, continuación a mitad de expedición ni versión Android. Sus animaciones son procedurales mediante pivotes de los modelos.
 
 Si no inicia, confirma que extrajiste todos los archivos y que tu equipo admite DirectX 11. Para informar un problema anota versión, pasos, resultado y equipo; conserva `Player.log` de la carpeta persistente. Las pruebas de beta con personas y los requisitos mínimos medidos se documentan aparte: un compilado correcto no sustituye esas verificaciones.

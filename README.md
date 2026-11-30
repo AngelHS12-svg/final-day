@@ -4,7 +4,7 @@ Proyecto universitario de supervivencia con zombis y aspiración de publicación
 
 La experiencia central: explorar lugares creíbles, encontrar suministros con utilidad real y decidir cuánto arriesgar antes de volver al refugio.
 
-**Candidata Windows 1.0.0-rc.2:** conserva el juego de rc.1 y añade un recorrido automático del ejecutable con perfil aislado. Consulta el [manual actual](Docs/MANUAL-WINDOWS.md), las [notas de versión](Docs/RELEASE-1.0.0-rc.2.md) y la [evidencia QA](Docs/QA/README.md). La beta externa y otro equipo siguen pendientes para Master. No incluye Android.
+**Release/Master Windows 1.0.0:** entrega con QA local, instalación limpia, prueba prolongada y verificación de resoluciones. Consulta el [manual](Docs/MANUAL-WINDOWS.md), las [notas de versión](Docs/RELEASE-1.0.0.md) y la [evidencia QA](Docs/QA/README.md). No se realizaron beta humana externa ni pruebas en otro hardware. Android está fuera del alcance.
 
 **Para jugar en Windows:** descarga el ZIP de [Releases](https://github.com/AngelHS12-svg/final-day/releases). **Para editar en otra computadora:** consulta la [guía de descarga, copia y clonación](Docs/DESCARGAR-Y-CLONAR.md).
 

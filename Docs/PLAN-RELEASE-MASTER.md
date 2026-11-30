@@ -2,6 +2,8 @@
 
 Plan original del 29 de noviembre de 2026; revisión de avance del 30 de noviembre. Las tareas pendientes todavía no constituyen funcionalidad entregada.
 
+Decisión final de aceptación: Release/Master 1.0.0 solo Windows con QA local, instalación limpia y prueba prolongada en la computadora disponible. El estudiante no dispone de otra PC y pidió realizar aquí la validación. Beta humana y otro hardware se declaran no ejecutados, sin inventar evidencia. Android fue excluido expresamente; el propietario se encarga de hacer público el repositorio.
+
 Avance del cierre: candidata Windows 1.0.0-rc.2, con 23 pruebas de regresión y 26 comprobaciones del recorrido completo dentro del Player, además de compilación sin errores ni advertencias. El guardado real y su copia permanecieron intactos. Portafolio y paquetes se preparan en `Entrega/v1.0.0-rc.2`; rc.1 se conserva como antecedente. La beta externa y otro equipo continúan pendientes para fundamentar Master; ver `Docs/QA/README.md`.
 
 Entrega académica indicada: jueves 3 de diciembre de 2026, sin hora especificada. Objetivo del estudiante: terminar hoy, domingo 29 de noviembre. Última decisión de alcance: **solo Windows**. El estudiante había confirmado que el docente pide Windows y Android; Android queda pendiente frente a esa exigencia, aunque se excluya del trabajo de hoy.

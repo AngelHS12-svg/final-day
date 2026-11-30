@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0",
   "result": "Passed",
-  "checks": 26,
+  "checks": 183,
   "failed_checks": 0,
   "player_errors": 0,
   "player_exit_code": 0,
   "original_profile_unchanged": true,
-  "payload_sha256": "3214d2d9b1280c0fdf1bc7729809009634f0450721a13fc86e71c6ff8b8e5355",
+  "payload_sha256": "1a3c1c63ce4a495993dada1f649f98542d40ead8f00fb93a042e56afa367720e",
   "payload_unchanged": true,
-  "evidence_directory": "C:\\Users\\angel\\Final Day\\.validation\\RC2-Journey-Final",
+  "evidence_directory": "C:\\Users\\angel\\Final Day\\Docs\\QA\\Instalacion-local\\Resistencia-720p",
   "scope": "Automated compiled-player journey. Not an external beta or another-computer validation."
 }

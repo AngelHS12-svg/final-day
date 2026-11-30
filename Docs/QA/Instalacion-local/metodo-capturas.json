@@ -1,0 +1,5 @@
+{
+  "capturas_negras_excluidas": [],
+  "interfaz": "Inspeccion estatica separada en Docs/QA/Interfaz-resoluciones. Capturas negras de ventana sin foco no se usan como evidencia visual.",
+  "rendimiento": "Tiempos del bucle de Unity bajo limite de 60 FPS; no son tiempos GPU ni FPS maximos. Prueba local, no otro hardware."
+}
