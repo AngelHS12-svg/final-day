@@ -4,6 +4,8 @@ Proyecto universitario de supervivencia con zombis y aspiración de publicación
 
 La experiencia central: explorar lugares creíbles, encontrar suministros con utilidad real y decidir cuánto arriesgar antes de volver al refugio.
 
+**Candidata de cierre Windows 1.0.0-rc.1:** estados explícitos, trigger de extracción, protección del botín ante fallos de guardado, música/SFX con volumen y 23 pruebas aprobadas. Consulta el [manual actual](Docs/MANUAL-WINDOWS.md), las [notas de versión](Docs/RELEASE-1.0.0-rc.1.md) y la [evidencia QA](Docs/QA/README.md). La beta externa y otro equipo siguen pendientes para Master. No incluye Android.
+
 **Para jugar en Windows:** descarga el ZIP de [Releases](https://github.com/AngelHS12-svg/final-day/releases). **Para editar en otra computadora:** consulta la [guía de descarga, copia y clonación](Docs/DESCARGAR-Y-CLONAR.md).
 
 ## Estado comprobado
@@ -22,6 +24,7 @@ La escena `Assets/FinalDay/Scenes/ExplorationPrototype.unity` es el prototipo de
 
 ## Documentación
 
+- [Plan de cierre Release/Master 1.0.0](Docs/PLAN-RELEASE-MASTER.md): diagnóstico frente a la rúbrica, alcance final, QA, portafolio PDF y criterios de entrega.
 - [Misión y controles de la demo](Docs/ENTREGA-HOY.md): contenido jugable con zombis, combate y modelos propios.
 - [Visión y diseño inicial](Docs/DISENO.md): requisitos del creador, propuestas y preguntas abiertas.
 - [Primer prototipo y ruta de trabajo](Docs/PLAN.md): alcance, tareas y criterios de aceptación.

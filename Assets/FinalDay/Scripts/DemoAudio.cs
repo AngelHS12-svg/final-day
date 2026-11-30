@@ -27,7 +27,8 @@ namespace FinalDay
                 clip.SetData(samples, 0);
                 clips[kind] = clip;
             }
-            AudioSource.PlayClipAtPoint(clip, position, volume);
+            if (GameAudio.Instance != null) GameAudio.Instance.PlayEffect(clip, position, volume);
+            else AudioSource.PlayClipAtPoint(clip, position, volume);
         }
     }
 }

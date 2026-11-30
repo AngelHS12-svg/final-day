@@ -116,7 +116,8 @@ namespace FinalDay.Tests
             Assert.IsTrue(session.HasSupplies);
             var controller=session.player.GetComponent<CharacterController>();
             controller.enabled=false; session.player.transform.position=session.refuge.position+Vector3.up*.2f; controller.enabled=true;
-            yield return null; yield return null;
+            var extractionDeadline=Time.realtimeSinceStartup+3;
+            while(!session.Won && Time.realtimeSinceStartup<extractionDeadline) yield return null;
             Assert.IsTrue(session.Won);
             Assert.IsFalse(session.IsRunning);
             InputSystem.RemoveDevice(mouse); InputSystem.RemoveDevice(keyboard);

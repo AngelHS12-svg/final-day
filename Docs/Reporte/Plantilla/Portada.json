@@ -1,0 +1,21 @@
+{
+  "institucion": "UNIVERSIDAD TECNOLÓGICA DE ORIENTAL",
+  "titulo": "PORTAFOLIO DE INGENIERÍA Y DISEÑO",
+  "proyecto": "FINAL DAY",
+  "materia": "Optativa Creación de Videojuegos",
+  "estudiante": "ÁNGEL HUERTA SÁNCHEZ",
+  "grado": "10mo CUATRIMESTRE",
+  "matricula": "6223110156",
+  "docente": "MTRO. OLIVER PEREGRINA LUNA",
+  "lugar_fecha": "Oriental, Pue. Noviembre de 2026",
+  "fuente": "Arial",
+  "interlineado": 1.5,
+  "titulo_pt": 16,
+  "titulo_negrita": true,
+  "materia_pt": 16,
+  "materia_negrita": false,
+  "datos_pt": 14,
+  "etiquetas_negrita": false,
+  "nombres_negrita": true,
+  "procedencia": "Datos y diseño de las imágenes adjuntas por el estudiante; el fondo institucional se conserva sin alterar."
+}

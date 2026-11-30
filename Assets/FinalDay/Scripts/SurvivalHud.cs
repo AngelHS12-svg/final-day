@@ -54,15 +54,19 @@ namespace FinalDay
             storage=Label(inventory.transform,"",17,paper,28,-438,624,88);
             Label(inventory.transform,"I o ESC para cerrar",16,lime,28,-538,624,30);
 
-            menu=Panel("Menú",transform,new Vector2(.5f,.5f),new Vector2(-410,310),new Vector2(820,620)).gameObject;
+            menu=Panel("Menú",transform,new Vector2(.5f,.5f),new Vector2(-410,380),new Vector2(820,760)).gameObject;
             Label(menu.transform,"BOSQUE DE SANTA LUCÍA   /   SUPERVIVENCIA",16,lime,36,-28,748,30);
             menuTitle=Label(menu.transform,"FINAL DAY",52,paper,36,-76,748,78);
-            menuBody=Label(menu.transform,"",21,paper,36,-172,748,210);
-            stats=Label(menu.transform,"",18,lime,36,-386,748,50);
-            startButton=Button(menu.transform,"COMENZAR EXPEDICIÓN   [ ENTER ]",new Vector2(36,-454),session.Begin);
-            resumeButton=Button(menu.transform,"REANUDAR   [ ENTER / ESC ]",new Vector2(36,-454),session.Resume);
-            restartButton=Button(menu.transform,"VOLVER A JUGAR   [ ENTER ]",new Vector2(36,-454),session.Restart);
-            Label(menu.transform,"1 primera persona   ·   2 tercera persona   ·   3 vista táctica",17,paper,36,-550,748,32);
+            menuBody=Label(menu.transform,"",20,paper,36,-166,748,210);
+            stats=Label(menu.transform,"",17,lime,36,-374,748,50);
+            startButton=Button(menu.transform,"COMENZAR EXPEDICIÓN   [ ENTER ]",new Vector2(36,-436),session.Begin);
+            resumeButton=Button(menu.transform,"REANUDAR   [ ENTER / ESC ]",new Vector2(36,-436),session.Resume);
+            restartButton=Button(menu.transform,"VOLVER A JUGAR   [ ENTER ]",new Vector2(36,-436),session.Restart);
+            AudioSlider("MÚSICA", -524, GameAudio.Instance.MusicVolume, GameAudio.Instance.SetMusicVolume);
+            AudioSlider("EFECTOS", -570, GameAudio.Instance.EffectsVolume, GameAudio.Instance.SetEffectsVolume);
+            Button(menu.transform,"SALIR DEL JUEGO",new Vector2(526,-632),session.Quit,258);
+            Label(menu.transform,"1 primera · 2 tercera · 3 táctica\nEl progreso se guarda al extraer.",17,paper,36,-636,475,65);
+            Label(menu.transform,"VERSIÓN "+Application.version+"   /   WINDOWS   /   UN JUGADOR",15,lime,36,-716,748,26);
             inventory.SetActive(false);
         }
 
@@ -133,12 +137,30 @@ namespace FinalDay
             var text=go.GetComponent<Text>(); text.font=font; text.fontSize=size; text.color=color; text.text=value; text.raycastTarget=false;
             return text;
         }
-        GameObject Button(Transform parent,string text,Vector2 position,UnityEngine.Events.UnityAction action)
+        void AudioSlider(string title,float y,float value,UnityEngine.Events.UnityAction<float> changed)
         {
-            var rect=Panel("Botón",parent,new Vector2(0,1),position,new Vector2(748,64));
+            var caption=Label(menu.transform,title+"  "+Mathf.RoundToInt(value*100)+"%",17,paper,36,y,210,30);
+            var rail=Panel(title,menu.transform,new Vector2(0,1),new Vector2(250,y-3),new Vector2(534,28));
+            rail.GetComponent<Image>().color=new Color(.14f,.20f,.16f);
+            var handle=Panel("Control",rail,new Vector2(0,1),Vector2.zero,new Vector2(18,28));
+            handle.GetComponent<Image>().color=lime;
+            var slider=rail.gameObject.AddComponent<Slider>();
+            slider.targetGraphic=handle.GetComponent<Image>();
+            slider.handleRect=handle;
+            slider.direction=Slider.Direction.LeftToRight;
+            slider.minValue=0; slider.maxValue=1;
+            rail.GetComponent<Image>().raycastTarget=true;
+            handle.GetComponent<Image>().raycastTarget=true;
+            slider.SetValueWithoutNotify(value);
+            slider.onValueChanged.AddListener(v=>{ caption.text=title+"  "+Mathf.RoundToInt(v*100)+"%"; changed(v); });
+        }
+
+        GameObject Button(Transform parent,string text,Vector2 position,UnityEngine.Events.UnityAction action,float width=748)
+        {
+            var rect=Panel("Botón",parent,new Vector2(0,1),position,new Vector2(width,64));
             var image=rect.GetComponent<Image>(); image.color=new Color(.35f,.43f,.24f); image.raycastTarget=true;
             var button=rect.gameObject.AddComponent<Button>(); button.targetGraphic=image; button.onClick.AddListener(action);
-            var label=Label(rect,text,21,paper,16,-13,716,40); label.alignment=TextAnchor.MiddleCenter;
+            var label=Label(rect,text,21,paper,16,-13,width-32,40); label.alignment=TextAnchor.MiddleCenter;
             return rect.gameObject;
         }
     }

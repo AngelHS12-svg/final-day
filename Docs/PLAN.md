@@ -1,5 +1,7 @@
 # Plan de desarrollo propuesto
 
+Para la entrega final universitaria, consultar el [plan de cierre Release/Master 1.0.0](PLAN-RELEASE-MASTER.md), revisado el 29 de noviembre de 2026. Este archivo conserva el plan y los avances históricos.
+
 Estado: demo básica de supervivencia para una entrega de avances hoy. La fecha de entrega final se concretará más adelante; los hitos posteriores se ordenan por dependencia.
 
 Actualización para la entrega de hoy: existe una demo local jugable con siete infectados (incluido un mutante), armas, recarga, curación, objetos y búsqueda de cajas, acceso por puerta o ventana rompible, tres cámaras y estados de inicio, pausa, victoria, derrota y reinicio. Doce pruebas automatizadas aprobadas en Unity, incluidas dos que entran en Play. Ver [entrega](ENTREGA-HOY.md). Las notas del primer avance más abajo conservan su estado histórico.

@@ -10,6 +10,7 @@ namespace FinalDay
         public Light muzzleFlash;
         public int Magazine { get; private set; } = 12;
         public int Reserve { get; private set; } = 36;
+        public int ReserveSpace => 120 - Reserve;
         public bool Melee { get; private set; }
         public bool Reloading => Time.time < reloadUntil;
         public float HitMarkerUntil { get; private set; }
@@ -58,7 +59,7 @@ namespace FinalDay
             if (input.Fire && Time.frameCount > session.LastMenuFrame + 1 && Time.time >= nextAttack && !Reloading) Attack(ray);
         }
 
-        public void AddAmmo(int amount) { Reserve = Mathf.Min(120, Reserve + Mathf.Max(0, amount)); }
+        public void AddAmmo(int amount) { Reserve += Mathf.Min(ReserveSpace, Mathf.Max(0, amount)); }
 
         public Ray AimRay()
         {

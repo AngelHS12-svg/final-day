@@ -30,6 +30,8 @@ namespace FinalDay
             BakeNavigation();
             CreatePlayer();
             SpawnZombies();
+            session.gameObject.AddComponent<GameAudio>();
+            session.gameObject.AddComponent<RuntimePerformanceRecorder>();
             new GameObject("Interfaz").AddComponent<SurvivalHud>().session = session;
             new GameObject("Eventos de interfaz", typeof(EventSystem), typeof(InputSystemUIInputModule));
         }
@@ -173,6 +175,12 @@ namespace FinalDay
             var marker=LowPolyFactory.Primitive(PrimitiveType.Cylinder,"Zona de extracción",world,p+Vector3.up*.12f,new Vector3(4,.03f,4),"safe");
             session=new GameObject("Partida").AddComponent<SurvivalSession>(); session.refuge=marker.transform;
             session.progress=session.gameObject.AddComponent<RefugeProgress>();
+            var extraction = new GameObject("Trigger de extracción");
+            extraction.transform.SetParent(world, false);
+            extraction.transform.position = p;
+            extraction.layer = 10;
+            session.extractionZone = extraction.AddComponent<ExtractionZone>();
+            session.extractionZone.session = session;
             foreach(var x in new[]{-3f,3f})
             {
                 Box("Poste",p+new Vector3(x,1.5f,0),new Vector3(.2f,3,.2f),"wood");

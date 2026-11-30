@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#132b27"/>
+<path d="M0 650L200 410 380 600 650 260 1024 630V1024H0Z" fill="#24483b"/>
+<circle cx="515" cy="565" r="355" fill="#192e27" stroke="#b7d96c" stroke-width="18"/>
+<path d="M250 570L505 350 765 570Z" fill="#d49652"/>
+<path d="M305 565H710V825H305Z" fill="#dfc7a0"/>
+<path d="M450 625H565V825H450ZM585 630H660V710H585Z" fill="#18342e"/>
+<path d="M605 280L695 130M735 90Q890 170 880 310M730 145Q835 205 830 300" fill="none" stroke="#b7d96c" stroke-width="14"/>
+<text x="510" y="890" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="120" fill="#e4efc3">FD</text></svg>

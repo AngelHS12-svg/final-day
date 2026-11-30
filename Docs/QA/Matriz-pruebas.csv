@@ -1,0 +1,15 @@
+id,tipo,requisito,resultado_esperado,evidencia,estado
+F01,Funcionalidad,Mochila,Recoleccion atomica y capacidad respetada,ExplorationTests y SurvivalGameplayTests,Aprobado automatizado
+F02,Funcionalidad,Interaccion,No recoger fuera de alcance ni a traves de pared,ExplorationTests,Aprobado automatizado
+F03,Funcionalidad,Combate,Disparo recarga curacion y victoria funcionales,DemoHasNavigationCombatHealingLootAndVictory,Aprobado automatizado
+F04,Funcionalidad,Persistencia,Guardar recuperar copia y no duplicar ultima extraccion,RefugeProgressTests,Aprobado automatizado
+F05,Funcionalidad,Transacciones,Fabricar y retirar conservan saldos ante mochila llena o fallo de escritura,RefugeProgressTests,Aprobado automatizado
+F06,Funcionalidad,Estados,No reanudar derrota ni curar en pausa,StatesBlockInvalidActionsAndFailedExtractionPreservesCargo,Aprobado automatizado
+F07,Funcionalidad,Trigger,Solo jugador con mision puede completar y fallo de guardado conserva carga,StatesBlockInvalidActionsAndFailedExtractionPreservesCargo,Aprobado automatizado
+F08,Funcionalidad,Municion,Reserva sin desbordamiento y transferencia limitada por capacidad,ReleaseFlowTests y revision de calculo de SurvivalSession,Aprobado automatizado y revision
+F09,Audio,Musica,Muestras finitas sin clipping y empalme sin salto,OriginalMusicLoopsWithoutInvalidSamplesOrClipping,Aprobado automatizado
+M01,Manual,UI Windows,Inicio y salida mediante botones,Copia de prueba observada con Computer Use,Aprobado manual asistido
+M02,Manual,Teclado Windows,I abre mochila y Esc pausa,Confirmacion del estudiante el 29 de noviembre de 2026,Aprobado por estudiante
+P01,Rendimiento,Escena inicial,Medir equipo cuadros tiempos y memoria,Rendimiento.csv observacion local con limite de 120000 cuadros,Medido alcance limitado
+P02,Rendimiento,Equipo minimo,Recorrido de cinco minutos en otro equipo con registro,Pendiente,Pendiente
+B01,Jugabilidad,Beta externa,Observar de tres a cinco jugadores independientes,Instrumento-beta.md preparado,Pendiente

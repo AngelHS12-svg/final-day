@@ -93,7 +93,7 @@ namespace FinalDay
             if (motion != null) motion.enabled = false;
             var visual = transform.Find("Modelo");
             if (visual != null) visual.localRotation = Quaternion.Euler(-83, 0, 0)*visual.localRotation;
-            session.Kills++;
+            session.RegisterKill();
             DemoAudio.Play("fall", transform.position, .3f);
             Destroy(gameObject, 12);
         }

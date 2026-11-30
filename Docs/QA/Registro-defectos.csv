@@ -1,0 +1,6 @@
+id,gravedad,defecto,correccion,verificacion,estado
+B01,Grave,Victoria mostrada aunque no se guardara la extraccion,Conservar estado y carga cuando falla RecordExtraction,ReleaseFlowTests fallo de escritura,Aprobado
+B02,Grave,Sobrante de municion descartado con reserva llena,Transferir solo ReserveSpace y evitar suma con overflow,ReleaseFlowTests y revision del calculo de transferencia,Aprobado
+B03,Compilacion,Conflicto entre enum SessionState y UnityEditor.SessionState,Renombrar enum ExpeditionState,Compilacion posterior y pruebas,Aprobado
+B04,Arte previo,Orientacion y pivotes incorrectos del FBX,Ajustes de importacion y rotacion local conservada,Pruebas de prefabs y brazo durante Play,Aprobado regresion
+B05,Movimiento previo,Desplazamientos cortos ignorados por CharacterController,minMoveDistance configurado a cero,RuntimeSmokeTests,Aprobado regresion

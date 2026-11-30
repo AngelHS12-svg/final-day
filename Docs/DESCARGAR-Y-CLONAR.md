@@ -2,8 +2,10 @@
 
 ## Jugar en Windows
 
+La candidata actual es **1.0.0-rc.1**, con música, estados y extracción revisados. Su ZIP se llama `FinalDay-1.0.0-rc.1-Windows-x64.zip`; el proyecto editable está en `FinalDay-1.0.0-rc.1-Proyecto-Unity.zip`. Las instrucciones de extracción son iguales a las de v02. Los archivos antiguos se conservan como antecedentes.
+
 1. Abre [Final Day en GitHub](https://github.com/AngelHS12-svg/final-day). Inicia sesión con una cuenta que tenga acceso al repositorio privado.
-2. Abre [Releases](https://github.com/AngelHS12-svg/final-day/releases) y descarga **FinalDay-Demo-Windows.zip** desde **Assets**. El archivo «Source code (zip)» contiene el proyecto editable.
+2. Abre [Releases](https://github.com/AngelHS12-svg/final-day/releases) y elige el ZIP de Windows de la versión que quieres probar desde **Assets**. Para v02 se llama `FinalDay-Demo-Windows.zip`; para la candidata actual, `FinalDay-1.0.0-rc.1-Windows-x64.zip`. El archivo «Source code (zip)» contiene el proyecto editable.
 3. Extrae el ZIP completo en una carpeta local. Ejecuta `Final Day.exe` junto a la carpeta `Final Day_Data`, `UnityPlayer.dll` y los demás archivos extraídos. No necesitas instalar Unity para jugar. El ejecutable incluido es para Windows de 64 bits.
 4. Consulta [la guía de controles](ENTREGA-HOY.md) para iniciar una expedición.
 
